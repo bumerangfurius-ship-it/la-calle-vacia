@@ -1,5 +1,8 @@
 # Índice de directrices — La calle vacía
 
+## Documentación complementaria
+- [Biblia de personajes](../PERSONAJES.md) — fichas, relaciones, edades, evolución y elementos pendientes de los personajes.
+
 La carpeta contiene documentos independientes por bloques de diez preguntas. Cada archivo recoge exclusivamente las decisiones de ese bloque.
 
 ## Bloques documentados
