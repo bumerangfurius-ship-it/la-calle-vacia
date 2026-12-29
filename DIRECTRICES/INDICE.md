@@ -7,7 +7,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 
 ## Bloques documentados
 
-- [011–020](011-020.md) — Capítulo 1: carretera, gasolinera y explotación agrícola; la aldea definitiva se descubre al final del capítulo. Incluye corrección de continuidad confirmada el 29-12-2026.
+- [011–020](011-020.md) — Capítulo 1: carretera, gasolinera y explotación agrícola; la aldea definitiva se descubre al final del capítulo. La libertad total comienza justo después de preparar el refugio temporal.
 - [021–030](021-030.md) — Aldea y reconstrucción inicial.
 - [031–040](031-040.md) — Gestión y población del asentamiento. La referencia inicial a la escuela como centro de gestión queda sustituida por la decisión posterior del bloque 101–110: el ayuntamiento será el centro principal.
 - [041–050](041-050.md) — Defensas, ataques y amenazas.
@@ -18,7 +18,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [091–100](091-100.md)
 - [101–110](101-110.md) — Aldea definitiva y ayuntamiento.
 - [111–120](111-120.md)
-- [121–130](121-130.md) — incluye la corrección confirmada de la pregunta 130 a la opción 4.
+- [121–130](121-130.md) — Incluye la corrección confirmada de la pregunta 130 a la opción 4.
 - [131–140](131-140.md)
 - [141–150](141-150.md)
 - [151–160](151-160.md) — Inventario, saqueo y equipamiento.
@@ -26,12 +26,13 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [171–180](171-180.md)
 - [181–190](181-190.md)
 - [191–200](191-200.md)
-- [201–210](201-210.md)
+- [201–210](201-210.md) — Tiempo, descanso y clima.
+- [211–220](211-220.md) — Sistema de misiones: aparición, aceptación, registro, seguimiento, abandono y recompensas. La cuestión identificada como P211 en ese documento permanece pendiente de aclaración.
+- [221–230](221-230.md) — Cooperativo, abandono de misiones, desconexiones, puntos de reaparición y recuperación de pertenencias.
 
 ## Bloques que todavía hay que recuperar y documentar
 
 - **001–010 — INICIO DEL DISEÑO DE LA HISTORIA:** corresponde a las primeras diez preguntas que diseñamos juntos justo después de terminar el prólogo. No es el prólogo en sí. Falta recuperar y documentar el contenido completo para incorporarlo como `001-010.md`.
-- [211–220](211-220.md) — Sistema de misiones: aparición, aceptación, diario/menú/mapa, ayudas de objetivos, abandono, recompensas y consecuencias. La pregunta 211 sobre cooperativo queda pendiente.
 
 ## Fuente histórica
 
