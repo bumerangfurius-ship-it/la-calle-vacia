@@ -3,6 +3,7 @@
 Proyecto de videojuego de supervivencia zombi en 3D, con narrativa, exploración y cooperativo.
 
 ## Documentación principal
+- [Biblia de personajes](PERSONAJES.md) — fichas y continuidad de los personajes.
 - [Instrucciones permanentes para Claude](CLAUDE.md)
 - [Índice de directrices](DIRECTRICES/INDICE.md)
 - [Protocolo de trabajo](DIRECTRICES/PROTOCOLO_DE_TRABAJO.md)
