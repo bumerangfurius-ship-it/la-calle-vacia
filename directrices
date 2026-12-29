@@ -1,0 +1,2279 @@
+DIRECTRICES DE DESARROLLO
+
+CAPÍTULO 1 — CONTINUACIÓN DEL PRÓLOGO
+
+Versión: 0.2
+Estado: Desarrollo narrativo en curso.
+
+---
+
+1. CONCEPTO GENERAL
+
+Desarrollar el primer capítulo de un videojuego de supervivencia zombi de mundo abierto, con cooperativo de 1 a 4 jugadores.
+
+La historia debe mantener el estilo establecido en el prólogo:
+
+- Seria, cruda y realista.
+- Con personajes creíbles, emociones y conflictos humanos.
+- Con pequeños momentos de humor natural.
+- Narrativa ambiental mediante escenarios, objetos, documentos y conversaciones.
+- Sin abusar de cinemáticas ni explicaciones excesivas.
+
+La historia principal debe funcionar tanto para un jugador como para partidas cooperativas de hasta cuatro.
+
+2. SALTO TEMPORAL
+
+El capítulo 1 comienza entre cinco y seis años después del inicio del apocalipsis.
+
+El mundo ha cambiado considerablemente:
+
+- Existen asentamientos de supervivientes.
+- Algunos grupos han desarrollado sus propias normas y estructuras.
+- La naturaleza ha recuperado terreno en muchas zonas.
+- Los recursos y la seguridad son cada vez más importantes.
+- El mundo debe transmitir que han pasado años desde el colapso.
+
+No explicar todo de golpe. El jugador debe descubrir cómo ha cambiado el mundo.
+
+3. ESCENA INICIAL: LA CARRETERA
+
+El capítulo comienza con Diego y Mel viajando juntos por una carretera.
+
+Ambos han tenido que abandonar el bar que sirvió como refugio durante los primeros días del apocalipsis.
+
+La escena debe ser jugable y permitir que el jugador:
+
+- Explore visualmente el entorno.
+- Observe vehículos abandonados y construcciones deterioradas.
+- Escuche conversaciones naturales entre Diego y Mel.
+- Descubra progresivamente qué ocurrió en el bar.
+- Conozca el estado actual de su relación.
+
+No revelar toda la historia del abandono del bar durante los primeros minutos.
+
+4. HISTORIA DE LA MUJER Y LA TRAICIÓN
+
+Una mujer que apareció durante el prólogo será importante para explicar la caída del bar.
+
+Antecedentes
+
+- Llegó al bar durante los primeros días del apocalipsis.
+- Permaneció allí varias semanas.
+- No tenía una relación especialmente cercana con Frank ni con Danny.
+- Manifestaba su intención de marcharse para buscar a su familia.
+- Finalmente abandonó el bar voluntariamente.
+- Consiguió encontrar a su familia.
+
+Encuentro con los bandidos
+
+Después de encontrar a su familia, se cruzó con un grupo de bandidos.
+
+- Los bandidos capturaron a su familia.
+- La obligaron a colaborar con ellos.
+- Querían conseguir información sobre dónde encontrar suministros.
+- La mujer reveló la ubicación del bar para proteger a su familia.
+
+No debe representarse automáticamente como una villana. Su decisión debe tener un conflicto moral y una motivación comprensible.
+
+5. ATAQUE AL BAR
+
+La información proporcionada por la mujer permitió a los bandidos localizar el bar.
+
+Los acontecimientos confirmados son:
+
+1. Los bandidos atacaron el bar por sorpresa.
+2. El grupo no tuvo tiempo suficiente para prepararse.
+3. Frank intentó defender a Danny.
+4. Danny murió durante el ataque.
+5. Frank terminó siendo capturado por los bandidos.
+6. Diego presenció cómo se llevaban a Frank.
+7. Diego y Mel consiguieron escapar juntos.
+8. Ambos tuvieron que abandonar el bar y todas sus pertenencias.
+
+Consecuencias emocionales
+
+La muerte de Danny y la captura de Frank deben tener consecuencias importantes en la historia.
+
+Danny era una figura conocida por Diego desde los primeros días del apocalipsis. Su pérdida debe sentirse.
+
+Frank era compañero de supervivencia de Diego y una persona importante para él. Su captura debe convertirse en una cuestión pendiente durante el capítulo.
+
+6. DIEGO Y FRANK
+
+Diego sabe que Frank fue capturado porque vio cómo se lo llevaban.
+
+No sabe qué ha ocurrido con él desde entonces.
+
+Diego quiere encontrarlo, pero considera que primero necesitan conseguir un refugio seguro.
+
+No debe olvidarse esta motivación durante el desarrollo de la historia.
+
+7. MEL Y LA BÚSQUEDA DE FRANK
+
+Mel también quiere ayudar a Frank.
+
+Sin embargo, considera que buscarlo inmediatamente sería demasiado peligroso.
+
+Su postura es comprensible:
+
+- No quiere abandonar a Frank.
+- Quiere ayudarlo.
+- Considera que primero deben asegurar su supervivencia.
+- Teme que una búsqueda sin preparación termine poniendo en peligro a ambos.
+
+El conflicto entre Diego y Mel debe desarrollarse de forma natural, sin convertir a ninguno de los dos en el personaje que siempre tiene razón.
+
+8. NUEVO OBJETIVO: ENCONTRAR UNA ALDEA
+
+Después de escapar del bar, Diego y Mel buscan una pequeña aldea que puedan convertir en un asentamiento permanente.
+
+No buscan solamente un refugio temporal.
+
+Quieren encontrar un lugar donde puedan:
+
+- Reconstruir edificios.
+- Fortificar el perímetro.
+- Organizar almacenes.
+- Conseguir alimentos.
+- Desarrollar cultivos.
+- Construir talleres.
+- Crear espacios comunes.
+- Acoger progresivamente a otros supervivientes.
+
+La aldea puede convertirse en una parte fundamental de la jugabilidad y la progresión del mundo.
+
+9. POSIBILIDADES DE JUGABILIDAD
+
+El diseño de la aldea debe contemplar desde el principio:
+
+- Construcción y reparación.
+- Gestión de recursos.
+- Mejoras defensivas.
+- Organización de suministros.
+- Asignación de tareas.
+- Interacción con supervivientes.
+- Expansión progresiva del asentamiento.
+
+El sistema debe ser compatible con cooperativo de hasta cuatro jugadores.
+
+Las decisiones y acciones de cada jugador deben contribuir al desarrollo del asentamiento.
+
+No convertir la construcción en una obligación repetitiva: debe tener consecuencias visibles y estar integrada en la historia.
+
+10. REQUISITOS DE COOPERATIVO
+
+La historia debe funcionar para 1, 2, 3 o 4 jugadores.
+
+Los jugadores adicionales deben participar en las escenas importantes.
+
+Se debe contemplar:
+
+- Adaptación de diálogos.
+- Sincronización de misiones.
+- Interacciones compartidas.
+- Construcción cooperativa.
+- Gestión de inventario y recursos.
+- Eventos y estados del mundo sincronizados.
+
+Ninguna misión principal debe depender obligatoriamente de una profesión concreta.
+
+11. ELEMENTOS PENDIENTES DE DEFINICIÓN
+
+No considerar definitivos los siguientes puntos:
+
+- Qué ocurrió exactamente con los supervivientes que escaparon del bar.
+- Qué ha sucedido con Frank durante su cautiverio.
+- Qué pretenden los bandidos con Frank.
+- Qué ocurrió con la familia de la mujer.
+- Qué fue de la mujer después de la traición.
+- Cómo se enteran Diego y Mel de la situación actual de Frank.
+- La ubicación y características exactas de la nueva aldea.
+- Los primeros acontecimientos jugables después de llegar a la aldea.
+
+12. REGLA DE CONTINUIDAD
+
+Estas directrices contienen decisiones narrativas confirmadas por el creador del proyecto.
+
+Los desarrolladores no deben inventar acontecimientos importantes ni modificar las relaciones entre personajes sin aprobación.
+
+El objetivo es construir una historia coherente, emocional y creíble, donde cada acontecimiento tenga consecuencias y donde el mundo evolucione junto a los personajes.
+
+Fin del documento — Versión 0.2.
+
+DIRECTRICES DE DESARROLLO — ALDEA Y RECONSTRUCCIÓN
+
+Bloque de decisiones 21-30
+
+1. Objetivo de esta zona
+
+Crear una pequeña aldea abandonada que Diego y Mel puedan convertir progresivamente en su asentamiento permanente.
+
+No debe sentirse como una base que el jugador recibe terminada, sino como un lugar que necesita trabajo, exploración, recursos y decisiones. La evolución física del entorno debe reflejar el progreso del jugador.
+
+2. Distribución y características
+
+- Aldea pequeña, de aproximadamente 8-12 edificios.
+- Completamente abandonada, pero relativamente bien conservada.
+- Dos zonas principales:
+  - Zona residencial: viviendas y espacios domésticos.
+  - Zona de servicios: pequeño comercio, granja, taller y edificios útiles.
+- Ambas zonas estarán conectadas mediante caminos parcialmente invadidos por la vegetación.
+- La aldea debe transmitir que la naturaleza lleva años recuperando el terreno.
+
+3. Dirección artística
+
+La referencia visual general será la atmósfera de abandono y recuperación natural de The Last of Us, desarrollando una identidad visual propia.
+
+Elementos deseados:
+
+- Vegetación creciendo entre calles y edificios.
+- Vehículos abandonados.
+- Fachadas deterioradas, pero no completamente destruidas.
+- Interiores con objetos cotidianos que cuenten historias.
+- Sensación de que la civilización desapareció hace años.
+
+La ambientación debe contar historias sin depender constantemente de diálogos o documentos explicativos.
+
+4. La escuela: futuro centro del asentamiento
+
+La antigua escuela será el corazón del futuro asentamiento.
+
+Estado inicial:
+
+- Presenta daños importantes.
+- Necesita una reconstrucción considerable.
+- Conserva mobiliario, pizarras, mesas y algunos materiales aprovechables.
+- Quedan objetos personales de antiguos alumnos y profesores que permiten descubrir pequeñas historias del pasado.
+- Faltan numerosos recursos para rehabilitarla.
+
+Evolución funcional
+
+La escuela comenzará siendo un almacén y taller improvisado.
+
+Conforme avance la reconstrucción, se transformará progresivamente en el centro principal del asentamiento.
+
+El equipo debe contemplar una evolución visual por etapas:
+
+1. Edificio abandonado y deteriorado.
+2. Limpieza y retirada de escombros.
+3. Primeras reparaciones y zonas funcionales.
+4. Instalación de almacenamiento y taller.
+5. Reconstrucción avanzada y transformación en centro del asentamiento.
+
+Cada etapa debe producir cambios visibles y reconocibles.
+
+5. Situación al llegar Diego y Mel
+
+La aldea no estará completamente libre de peligros.
+
+- Habrá un pequeño grupo de zombis.
+- Existirán rastros de antiguos supervivientes.
+- Los edificios y sus interiores deberán contener indicios de lo ocurrido anteriormente.
+- No se explicará inmediatamente el destino de quienes estuvieron allí.
+
+6. Primer descubrimiento narrativo
+
+La primera exploración debe dejar una pista de que alguien podría seguir viviendo cerca de la aldea.
+
+La intención es generar curiosidad y una incógnita que impulse al jugador a investigar.
+
+No revelar inmediatamente:
+
+- Quién es esa persona.
+- Dónde se encuentra.
+- Si representa una amenaza o una posible ayuda.
+- Cuánto tiempo lleva cerca de la aldea.
+
+La pista debe integrarse en el entorno y descubrirse de forma natural durante la exploración.
+
+7. Requisitos de diseño
+
+- La aldea debe ser pequeña, pero estar muy trabajada.
+- Cada edificio debe tener una función o aportar información narrativa.
+- La exploración debe recompensar la curiosidad.
+- La reconstrucción debe ser progresiva y visualmente perceptible.
+- La escuela debe tener especial importancia narrativa y jugable.
+- El diseño debe contemplar el cooperativo de 1 a 4 jugadores.
+- Los cambios del asentamiento deben sincronizarse correctamente para todos los jugadores.
+
+8. Decisiones pendientes
+
+- Identidad y ubicación de la persona que podría vivir cerca.
+- Qué ocurrió con los antiguos habitantes de la aldea.
+- Qué materiales serán necesarios para reconstruir cada edificio.
+- Qué instalaciones podrán construirse o mejorarse.
+- Qué acontecimientos narrativos se desbloquearán al recuperar la escuela.
+
+Resultado esperado: una aldea abandonada que pueda convertirse en un hogar para los jugadores, con una escuela como núcleo de reconstrucción y una primera incógnita narrativa que invite a explorar.
+
+DIRECTRICES DE DESARROLLO
+
+Sistema de defensas, ataques y amenazas del asentamiento
+
+Bloque de decisiones 41-50
+
+1. Construcción y mantenimiento de defensas
+
+- Los jugadores podrán construir manualmente barricadas, muros, puertas y otras defensas.
+- Los habitantes también podrán construir y reparar estructuras.
+- La preparación del asentamiento será importante: unas defensas descuidadas tendrán consecuencias durante los ataques.
+- Los ataques de zombis pondrán a prueba periódicamente la seguridad del asentamiento.
+
+2. Ataques de zombis
+
+- Los ataques podrán producirse mediante eventos.
+- El ruido generado por los jugadores y las actividades del asentamiento podrá atraer zombis.
+- No todos los ataques serán completamente previsibles.
+- Los zombis podrán destruir barricadas, puertas y defensas, dañar edificios e instalaciones y alcanzar zonas con recursos y cultivos.
+- Los daños serán progresivos y podrán repararse utilizando materiales y mano de obra.
+
+3. Reacciones de los habitantes
+
+Cuando los zombis entren en el asentamiento:
+
+- Cada habitante reaccionará según su personalidad, experiencia y habilidades.
+- Algunos combatirán y defenderán el asentamiento.
+- Otros buscarán refugio o ayudarán a personas vulnerables.
+- Podrá haber heridos, pérdidas de recursos y daños en edificios.
+- Las reacciones deberán ser coherentes con el perfil de cada NPC.
+
+4. Mortalidad
+
+- Los habitantes secundarios podrán morir durante los ataques.
+- Los personajes importantes estarán protegidos frente a muertes aleatorias.
+- Las pérdidas deberán tener consecuencias en las relaciones, las tareas y el funcionamiento del asentamiento.
+
+5. Variedad de zombis
+
+- Existirán diferentes variantes de zombis.
+- Las diferencias estarán relacionadas con resistencia, comportamiento y percepción.
+- Se mantendrá una estética realista y creíble.
+- Evitar monstruos exagerados o diseños fantásticos que rompan el tono del juego.
+
+6. Hordas
+
+- Habrá hordas que aparezcan inesperadamente por el mapa.
+- Otras se desplazarán por el mundo y podrán encontrarse con el asentamiento.
+- Su comportamiento deberá integrarse en el mundo abierto y no depender exclusivamente de eventos guionizados.
+
+7. Detección de amenazas
+
+- Los vigilantes podrán detectar amenazas a distancia.
+- Los jugadores podrán descubrir señales de peligro durante la exploración.
+- Algunas hordas podrán llegar sin aviso.
+- La información ayudará a prepararse, pero nunca garantizará seguridad absoluta.
+
+8. Expediciones para reducir amenazas
+
+Los jugadores podrán organizar expediciones para:
+
+- Limpiar zonas cercanas de zombis.
+- Descubrir rutas más seguras.
+- Localizar lugares donde se concentren grandes cantidades de zombis.
+- Reducir las amenazas alrededor del asentamiento.
+
+Las expediciones deberán implicar riesgos: heridos, pérdidas de recursos, desapariciones y supervivientes que no regresen.
+
+9. Amenazas adicionales
+
+El asentamiento estará expuesto a cuatro grandes categorías de amenazas:
+
+Zombis
+
+- Ataques y hordas.
+- Daños en defensas, edificios, instalaciones, recursos y cultivos.
+
+Grupos humanos hostiles
+
+- Saqueos.
+- Ataques.
+- Conflictos por recursos y territorio.
+
+Amenazas naturales
+
+- Tormentas.
+- Incendios.
+- Inundaciones.
+- Fenómenos meteorológicos extremos.
+
+Problemas internos
+
+- Conflictos entre habitantes.
+- Sabotajes.
+- Traiciones.
+- Disputas por recursos y decisiones de gestión.
+
+10. Criterios de diseño
+
+- Todas las amenazas deben tener consecuencias jugables y narrativas.
+- Evitar ataques repetitivos sin contexto.
+- La preparación, la gestión y las decisiones de los jugadores deben influir en los resultados.
+- Mantener coherencia con el tono de supervivencia realista del proyecto.
+- Diseñar estos sistemas pensando desde el principio en cooperativo de 1 a 4 jugadores.
+
+Pendiente de desarrollo
+
+- Frecuencia y escalado de los ataques.
+- Equilibrio de las variantes de zombis.
+- Funcionamiento detallado de las hordas itinerantes.
+- Sistemas de daños y reparación.
+- Tipos de grupos humanos hostiles.
+- Eventos naturales y sus efectos.
+- Sistema de consecuencias de las amenazas internas.
+
+DIRECTRICES DE DESARROLLO
+
+Historia y exploración del capítulo 1
+
+Bloque de decisiones 51-60
+
+1. Método de desarrollo
+
+La historia y las mecánicas deben desarrollarse de forma conjunta. Las decisiones narrativas deben tener reflejo en la jugabilidad y los sistemas del mundo deben aportar situaciones interesantes a la historia.
+
+2. Inicio del capítulo 1: conversación en carretera
+
+Diego y Mel viajan juntos después de escapar del bar.
+
+Contexto:
+
+- Danny murió durante el ataque al bar.
+- Frank fue capturado.
+- Diego quiere regresar para encontrarlo.
+- Mel también quiere ayudar, pero considera que primero necesitan un refugio seguro.
+
+La escena comienza con una discusión entre ambos. Diego no soporta la idea de abandonar a Frank, mientras Mel teme que una búsqueda precipitada termine costándoles la vida.
+
+Resolución: Diego acepta esperar, pero deja claro que no piensa olvidarse de Frank. Ambos acuerdan buscar primero un lugar seguro y después organizar su rescate.
+
+La discusión debe ser natural y emocional, mostrando que ambos tienen motivos comprensibles.
+
+3. Primera parada: gasolinera abandonada
+
+Durante el viaje encuentran una gasolinera abandonada.
+
+Características:
+
+- Conserva algunos suministros.
+- Hay zombis dentro y alrededor.
+- Puede utilizarse como primera zona de exploración del capítulo.
+- Sirve para introducir el saqueo de edificios, la gestión del inventario y la búsqueda de recursos.
+
+4. Exploración de la gasolinera
+
+Mel se queda vigilando el exterior mientras Diego entra.
+
+Diego encuentra:
+
+- Comida.
+- Bebidas.
+- Algunos objetos útiles.
+- Una palanca.
+
+La palanca se incorpora al inventario y podrá utilizarse como herramienta para determinados obstáculos y accesos bloqueados. No debe funcionar como una llave universal.
+
+5. Salida de la gasolinera
+
+Cuando Diego sale, ambos intercambian unas palabras. Mel detecta que se aproxima un pequeño grupo de zombis.
+
+Deciden marcharse inmediatamente, sin arriesgarse por conseguir más suministros.
+
+El encuentro debe ser breve y servir para reforzar que Diego y Mel priorizan la supervivencia.
+
+6. Continuación del viaje
+
+Diego y Mel todavía no tienen un destino definitivo.
+
+Deciden continuar hacia una zona rural donde Diego recuerda haber visto algunas casas aisladas.
+
+Su objetivo inmediato es:
+
+- Encontrar un lugar donde descansar.
+- Guardar los suministros.
+- Evaluar sus opciones.
+- Empezar a planificar cómo encontrar a Frank.
+
+No deben encontrar todavía su asentamiento definitivo de forma precipitada.
+
+7. Requisitos de diseño
+
+- Mantener un tono realista, crudo y emocional, con pequeños momentos de humor.
+- Evitar diálogos que expliquen de golpe todo lo sucedido durante los últimos años.
+- Integrar exploración, inventario y decisiones en la narrativa.
+- Diseñar las situaciones para cooperativo de 1 a 4 jugadores.
+- Mantener la relación entre Diego y Mel como una parte central de la historia.
+
+8. Pendiente
+
+- Diseñar las casas rurales y el siguiente lugar de descanso.
+- Decidir si encuentran supervivientes.
+- Continuar desarrollando la búsqueda de un asentamiento.
+- Retomar la trama de Frank y la posibilidad de encontrarlo.
+- Avanzar hacia el encuentro con el grupo de Irene y Nathan, respetando la cronología establecida.
+
+DIRECTRICES DE DESARROLLO
+
+Llegada y descubrimiento de la aldea
+
+Bloque de decisiones 61-70
+
+1. Primer refugio provisional
+
+Diego y Mel encuentran una pequeña explotación agrícola abandonada que utilizarán como refugio temporal.
+
+La finca contiene:
+
+- Una vivienda principal.
+- Un granero.
+- Terrenos de cultivo.
+- Construcciones auxiliares.
+- Espacio suficiente para descansar y almacenar recursos.
+
+No será su asentamiento definitivo.
+
+2. Motivo para abandonar la finca
+
+Diego y Mel comprenden que pueden sobrevivir allí, pero no construir el futuro que buscan.
+
+La finca presenta tres limitaciones:
+
+- Es demasiado pequeña para crecer.
+- Tiene puntos vulnerables difíciles de defender.
+- No dispone de suficientes instalaciones ni espacio para cultivar y recibir a otros supervivientes.
+
+La marcha será una decisión consciente, no una huida de emergencia.
+
+3. Descubrimiento de la aldea
+
+Diego y Mel descubren la aldea mientras exploran los alrededores y siguen una carretera secundaria por casualidad.
+
+El descubrimiento debe ser natural y jugable. Diego puede adelantarse buscando suministros y encontrar un camino parcialmente oculto por la vegetación.
+
+4. Aspecto de la aldea
+
+La aldea está muy deteriorada:
+
+- Vegetación invadiendo calles y construcciones.
+- Edificios dañados y parcialmente derrumbados.
+- Vehículos abandonados y oxidados.
+- Señales del paso de muchos años.
+- Naturaleza recuperando el terreno.
+
+Mantener una estética de supervivencia postapocalíptica realista, con identidad visual propia.
+
+5. Reacción de Mel
+
+Mel mantiene una actitud práctica y realista.
+
+Al llegar, empieza a señalar los problemas:
+
+- Accesos que deben asegurarse.
+- Edificios que necesitan reparaciones.
+- Posibles entradas para zombis.
+- Falta de agua y electricidad.
+- Necesidad de conseguir alimentos y materiales.
+
+No descarta instalarse, pero quiere comprobar que el lugar es viable.
+
+6. Reacción de Diego
+
+Diego le recuerda a Mel que llevan demasiado tiempo sobreviviendo de un lugar a otro y necesitan apostar por algún sitio.
+
+Sin embargo, acepta explorar la aldea con ella antes de tomar una decisión definitiva.
+
+7. Primera exploración
+
+Durante la primera exploración descubren:
+
+- Una vivienda relativamente conservada.
+- Un pequeño grupo de zombis.
+- Rastros de antiguos supervivientes.
+
+La antigua escuela todavía no se descubre en esta primera exploración. Se reservará para un momento posterior.
+
+8. Primera vivienda y refugio
+
+Diego y Mel deciden:
+
+- Limpiar y asegurar la vivienda.
+- Pasar allí su primera noche.
+- Guardar los suministros conseguidos.
+- Utilizarla como base provisional mientras estudian la aldea.
+
+Esta será la primera introducción práctica a la posibilidad de reclamar, limpiar y acondicionar edificios abandonados.
+
+9. Primera noche
+
+La primera noche será relativamente tranquila.
+
+Diego y Mel conversan sobre:
+
+- El futuro.
+- La posibilidad de establecerse allí.
+- Frank y la intención de encontrarlo.
+
+No habrá otro ataque durante esta escena. Es importante ofrecer un momento de calma después de los acontecimientos anteriores.
+
+10. Narrativa ambiental
+
+Dentro de la vivienda encuentran un conjunto de objetos cotidianos que permite reconstruir parte de la vida de sus antiguos habitantes.
+
+No debe tratarse necesariamente de un gran misterio. La intención es contar pequeñas historias mediante objetos, habitaciones y escenarios, sin depender siempre de diálogos o documentos explicativos.
+
+11. Continuidad y puntos pendientes
+
+- La aldea definitiva ya tiene un diseño preliminar de 8-12 edificios, con zona residencial y zona de servicios.
+- La antigua escuela será el futuro centro del asentamiento.
+- Cuando los personajes lleguen a la finca provisional, se hará una pausa para diseñar el mundo abierto completo. Si el mapa necesita modificaciones para encajar la historia, se podrán realizar.
+- Después se continuará con la exploración de la aldea.
+- Todavía está pendiente introducir la escuela y comenzar el tutorial progresivo de fabricación, reparación, construcción y reconstrucción.
+- La búsqueda de Frank seguirá siendo una motivación importante de Diego y Mel.
+
+DIRECTRICES DE DESARROLLO
+
+Exploración libre y sistema de mapas
+
+Bloque de decisiones 71-80
+
+1. Libertad de exploración
+
+A partir de la primera noche en la vivienda de la aldea, los jugadores tendrán libertad para explorar.
+
+- No habrá un recorrido obligatorio.
+- Los jugadores podrán decidir qué lugares visitar.
+- Podrán recoger recursos, explorar edificios y realizar actividades.
+- La historia principal continuará disponible, pero no impedirá la exploración libre.
+
+2. Organización inicial
+
+Mel propone organizar un plan para:
+
+- Localizar agua, alimentos y materiales.
+- Identificar edificios importantes.
+- Comprobar los peligros de la zona.
+- Decidir qué construcciones recuperar primero.
+
+Los jugadores podrán seguir ese plan o ignorarlo.
+
+3. Activación del minimapa
+
+Cuando comience la libertad de exploración, se habilitará el minimapa.
+
+- Mostrará la posición del jugador.
+- Representará caminos y terreno cercano.
+- Permitirá consultar marcadores de localizaciones descubiertas.
+- No mostrará automáticamente enemigos ni zombis.
+
+4. Descubrimiento de localizaciones
+
+Los jugadores podrán descubrir lugares mediante tres vías:
+
+- Exploración directa.
+- Mapas, carteles y documentos.
+- Información compartida por otros supervivientes.
+
+5. Información de las localizaciones
+
+Al descubrir una localización, el mapa mostrará únicamente:
+
+- Nombre.
+- Ubicación.
+
+No mostrará automáticamente recursos, peligros ni presencia de supervivientes. Esa información deberá obtenerse explorando.
+
+6. Diseño visual del minimapa
+
+El minimapa tendrá:
+
+- Estilo de videojuego de supervivencia.
+- Representación tridimensional del terreno.
+- Edificios simplificados.
+- Caminos, carreteras y vegetación reconocibles.
+- Marcadores de localizaciones descubiertas.
+
+No debe parecer un GPS moderno.
+
+7. Posición y tamaño
+
+- Ubicación: esquina superior izquierda de la pantalla.
+- Tamaño: pequeño y discreto.
+- Debe facilitar la orientación sin distraer de la exploración.
+
+8. Apertura del mapa completo
+
+- PC: botón específico del teclado.
+- Consolas: botón específico del mando.
+- Móviles: tocar directamente el minimapa.
+
+9. Adaptación multiplataforma
+
+El sistema debe funcionar en PC, consolas y móviles, adaptando controles e interfaz sin alterar las reglas de exploración.
+
+10. Criterios de diseño
+
+- Evitar llenar el mapa de marcadores desde el principio.
+- Favorecer el descubrimiento natural.
+- No revelar información que el jugador todavía desconoce.
+- Mantener la inmersión y la sensación de exploración.
+- Diseñar el sistema para cooperativo de 1 a 4 jugadores.
+
+Pendiente
+
+- Diseño visual definitivo del mapa completo.
+- Extensión y distribución del mundo abierto.
+- Regiones, carreteras y localizaciones.
+- Funcionamiento detallado de los marcadores.
+- Adaptación de la interfaz a cada plataforma.
+
+DIRECTRICES DE DESARROLLO
+
+Mapa completo, exploración y cooperación
+
+Bloque de decisiones 81-90
+
+1. Mapa completo
+
+El mapa será 3D e interactivo.
+
+Permitirá:
+
+- Acercar y alejar la cámara.
+- Girar la perspectiva.
+- Consultar localizaciones descubiertas.
+- Seleccionar marcadores.
+- Explorar visualmente el terreno y los edificios.
+
+2. Niebla de guerra
+
+El mundo estará cubierto inicialmente por niebla de guerra.
+
+- Las zonas se revelarán al explorarlas.
+- Las zonas descubiertas permanecerán visibles.
+- Las localizaciones se incorporarán al mapa cuando sean descubiertas.
+- No se mostrarán automáticamente enemigos, recursos ni secretos.
+
+3. Exploración cooperativa
+
+El descubrimiento del mapa se compartirá únicamente entre jugadores que estén cerca unos de otros.
+
+- Los jugadores alejados conservarán su propio progreso de exploración.
+- No habrá una sincronización automática de descubrimientos a cualquier distancia.
+- Los jugadores podrán separarse libremente.
+
+4. Libertad de separación
+
+No habrá una distancia máxima entre compañeros.
+
+Cada jugador podrá explorar cualquier región del mundo por su cuenta. La exploración individual no revelará automáticamente información al resto del grupo.
+
+5. Posición de compañeros
+
+El mapa mostrará siempre la posición de todos los compañeros, independientemente de la distancia.
+
+Cada compañero aparecerá identificado mediante el nombre de su personaje.
+
+6. Información de compañeros
+
+Al seleccionar a un compañero se mostrará:
+
+- Nombre del personaje.
+- Posición en el mapa.
+- Distancia respecto al jugador.
+
+No se mostrarán automáticamente su salud, necesidades ni estado.
+
+7. Marcadores personalizados
+
+Los jugadores podrán colocar marcadores libremente en cualquier punto del mapa, incluso en zonas todavía desconocidas.
+
+8. Privacidad de marcadores
+
+Cada jugador decidirá si comparte sus marcadores con el grupo.
+
+- Marcadores personales: solo visibles para su creador.
+- Marcadores compartidos: visibles para todos los compañeros.
+- La configuración podrá modificarse posteriormente.
+
+9. Colocación de marcadores
+
+El procedimiento será:
+
+1. Seleccionar un punto del mapa.
+2. Pulsar el botón específico para colocar el marcador.
+
+En móviles se adaptará mediante controles en pantalla.
+
+10. Compatibilidad
+
+El sistema debe funcionar en PC, consolas y móviles, manteniendo las mismas reglas y adaptando los controles a cada plataforma.
+
+Pendiente
+
+- Diseño visual definitivo del mapa.
+- Tipos de iconos disponibles para marcadores.
+- Posibilidad de añadir nombres o descripciones a los marcadores.
+- Rendimiento del mapa 3D en dispositivos móviles.
+- Detalles de sincronización del descubrimiento en cooperativo.
+
+DIRECTRICES DE DESARROLLO — BLOQUE 91-100
+
+Mapa y ubicación de la aldea
+
+1. Mapa existente
+
+- El mapa general del juego ya está diseñado por el usuario.
+- No se debe crear otro mapa desde cero.
+- Se utilizará como base el proyecto 3D «La calle vacía».
+- La ubicación definitiva de la aldea todavía debe elegirse dentro del mapa existente.
+- Se podrán realizar modificaciones localizadas si son necesarias para integrar correctamente el asentamiento.
+
+2. Entorno de la aldea
+
+La aldea estará situada en una zona rural que combine:
+
+- Bosques y abundante vegetación.
+- Campos abiertos y terrenos agrícolas.
+- Un camino rural que conecte varias granjas y pequeños pueblos.
+- Un río o arroyo cercano.
+- Espacio suficiente para ampliar el asentamiento.
+
+3. Relieve y accesos
+
+- La aldea estará situada sobre una pequeña colina.
+- Tendrá buena visibilidad de sus alrededores.
+- La elevación ofrecerá ciertas ventajas defensivas.
+- Existirá un único acceso principal relativamente fácil de controlar.
+- Este acceso podrá convertirse en un punto defensivo importante mediante barricadas, vigilancia y mejoras.
+
+4. Entrada de la aldea
+
+- La entrada tendrá un antiguo cartel metálico oxidado.
+- El cartel seguirá en pie, aunque deteriorado por el paso de los años.
+- Mostrará el nombre de la aldea.
+- Podrá restaurarse como parte de la evolución visual del asentamiento.
+
+5. Nombre
+
+- El nombre será de estilo americano.
+- Todavía no se ha elegido el nombre definitivo.
+- Deberá aparecer en el mapa del juego.
+- Se decidirá más adelante durante el desarrollo.
+
+6. Posibilidades jugables del entorno
+
+El entorno debe permitir:
+
+- Expediciones al bosque para conseguir recursos.
+- Exploración de granjas abandonadas.
+- Aprovechamiento de terrenos agrícolas.
+- Acceso al río o arroyo como posible fuente de agua.
+- Exploración de pequeños pueblos conectados por caminos rurales.
+- Construcción y ampliación progresiva del asentamiento.
+- Vigilancia y defensa del único acceso principal.
+
+7. Decisiones pendientes
+
+- Elegir la ubicación exacta de la aldea en el mapa 3D.
+- Decidir el nombre americano definitivo.
+- Diseñar el cartel metálico con el nombre.
+- Determinar cómo se integrarán el río, los bosques y las granjas en el terreno existente.
+- Comprobar si hacen falta modificaciones localizadas del mapa.
+
+IMPORTANTE: Estas directrices corresponden exclusivamente a las decisiones tomadas en las preguntas 91-100. No sustituyen los documentos anteriores del proyecto.
+
+
+DIRECTRICES DE DESARROLLO — BLOQUE 101-110
+
+Aldea definitiva y centro de operaciones
+
+1. Concepto general
+
+La aldea que se desarrolla en este bloque es el asentamiento definitivo de Diego y Mel, no la finca agrícola provisional.
+
+Será el hogar permanente de los jugadores y podrá evolucionar durante toda la partida.
+
+2. Distribución y tamaño
+
+- Aldea pequeña, con calles y espacios entre edificios.
+- Los edificios estarán mezclados, como en un pueblo tradicional.
+- No habrá zonas rígidamente separadas por función.
+- Inicialmente tendrá entre 8 y 12 edificios.
+- Los jugadores podrán reconstruir, adaptar y ampliar las instalaciones.
+
+3. Edificios
+
+Habrá una combinación de viviendas, comercios, edificios públicos y construcciones de utilidad todavía desconocida.
+
+Su estado será variado:
+
+- Algunos estarán bastante conservados.
+- Otros necesitarán reparaciones importantes.
+- Unos pocos estarán casi derrumbados.
+
+Esto permitirá priorizar las reconstrucciones según los recursos y necesidades de la comunidad.
+
+4. Ayuntamiento: centro principal
+
+El ayuntamiento sustituye a la antigua escuela como centro principal del asentamiento.
+
+Características:
+
+- Edificio de dos plantas.
+- Fachada de piedra o ladrillo.
+- Dañado, pero todavía aprovechable.
+- Necesitará reparaciones antes de funcionar plenamente como centro de operaciones.
+
+La antigua escuela seguirá existiendo y podrá recibir una función diferente.
+
+5. Interior del ayuntamiento
+
+Conservará:
+
+- Oficinas, mesas y archivadores.
+- Documentación antigua.
+- Sala de reuniones que podrá convertirse en centro de planificación.
+- Despacho del antiguo alcalde, con información sobre la historia del pueblo.
+- Habitaciones adicionales que los jugadores podrán adaptar a sus necesidades.
+
+6. Exterior y mercado
+
+Alrededor del ayuntamiento habrá una zona abierta que podrá convertirse en mercado e intercambio.
+
+Este espacio servirá para:
+
+- Comercio entre supervivientes.
+- Intercambio de recursos.
+- Desarrollo de relaciones con otros asentamientos.
+- Futuras instalaciones comerciales.
+
+7. Decisiones confirmadas
+
+- La aldea definitiva tendrá entre 8 y 12 edificios inicialmente.
+- Su distribución será la de un pueblo tradicional.
+- El ayuntamiento será el centro principal.
+- La escuela tendrá otra función.
+- El ayuntamiento estará dañado, pero será aprovechable.
+- Habrá una zona de mercado e intercambio alrededor del ayuntamiento.
+
+8. Pendiente de desarrollo
+
+- Definir la función definitiva de la escuela.
+- Diseñar las funciones de cada edificio.
+- Determinar qué habitaciones del ayuntamiento se podrán adaptar.
+- Diseñar el sistema de mercado e intercambio.
+- Establecer las posibilidades de ampliación de la aldea.
+
+IMPORTANTE: Este documento recoge exclusivamente las decisiones de las preguntas 101-110. Debe utilizarse junto con los demás documentos del proyecto, sin sustituirlos.
+
+Directrices de desarrollo — Mundo vivo y economía inicial
+
+Bloque de preguntas 111-120
+
+1. Objetivo general
+
+El mundo abierto debe sentirse vivo, incluso cuando los jugadores no estén presentes. Los asentamientos, grupos de supervivientes, comerciantes y amenazas deben tener cierta actividad propia.
+
+El mundo no debe limitarse a esperar a que el jugador llegue a una localización para que suceda algo.
+
+2. Simulación del mundo
+
+Se utilizará un sistema híbrido:
+
+- El mundo realizará simulaciones generales a distancia.
+- Los grupos humanos podrán desplazarse y cambiar de ubicación.
+- Los asentamientos podrán consumir recursos y experimentar cambios.
+- Las hordas de zombis podrán desplazarse por el mapa.
+- Los acontecimientos detallados se activarán cuando los jugadores se acerquen a una zona.
+
+El objetivo es mantener un mundo dinámico sin tener que simular cada NPC y cada objeto constantemente.
+
+3. Encuentros con supervivientes
+
+Los encuentros podrán producirse de tres maneras:
+
+- Aleatoriamente durante la exploración.
+- En localizaciones concretas.
+- Mediante acontecimientos dinámicos del mundo.
+
+No todos los encuentros tendrán que convertirse en misiones. Algunos serán situaciones cotidianas, otros podrán derivar en conflictos, rescates, intercambios o historias secundarias.
+
+4. Comportamiento de los NPC
+
+Los NPC reaccionarán según:
+
+- Su personalidad.
+- Sus experiencias anteriores.
+- Las circunstancias del encuentro.
+- La reputación que tengan los jugadores o su asentamiento.
+
+No todos reaccionarán igual ante una amenaza, una negociación o una petición de ayuda.
+
+5. Grupos humanos persistentes
+
+Los grupos humanos tendrán continuidad en el mundo.
+
+Las decisiones de los jugadores podrán cambiar su futuro:
+
+- Si matan a sus integrantes, el grupo podrá dejar de existir como amenaza activa.
+- Si los dejan inconscientes, podrán recuperarse y recordar lo sucedido.
+- Si los perdonan, podrán volver a encontrarse con ellos.
+- Si los ayudan, podrán convertirse en aliados o mantener relaciones positivas.
+
+Los grupos no deben desaparecer artificialmente al terminar un encuentro.
+
+6. Memoria de los NPC
+
+Se implementará un sistema de memoria individual y colectiva.
+
+- Los personajes recordarán encuentros, favores y conflictos.
+- Los grupos podrán compartir información sobre los jugadores.
+- La información no se transmitirá automáticamente a todos los integrantes.
+- Las acciones podrán tener consecuencias a largo plazo.
+
+Esto permitirá que las decisiones tengan repercusiones más allá de la misión en la que se produjeron.
+
+7. Sistema económico
+
+El mundo contará con un sistema de dinero propio del universo del juego.
+
+El comercio combinará:
+
+- Dinero.
+- Trueque.
+- Intercambio de recursos.
+- Productos especialmente valorados por cada asentamiento.
+
+Los precios podrán variar dependiendo de las necesidades, reservas y disponibilidad de cada comunidad.
+
+8. Moneda: Chapas
+
+La moneda se llamará Chapas.
+
+Características confirmadas:
+
+- Será una moneda creada después del apocalipsis.
+- Una comunidad grande será responsable de su creación.
+- Posteriormente, una alianza de asentamientos extenderá su utilización.
+- Todas las Chapas tendrán exactamente el mismo valor.
+- Se utilizarán como moneda común para facilitar el comercio.
+
+Diseño visual
+
+Las Chapas serán tapones metálicos de color rojo con franjas blancas.
+
+El diseño debe ser reconocible dentro del universo del juego, sin reproducir logotipos comerciales reales.
+
+9. Obtención de Chapas
+
+Los jugadores podrán conseguir Chapas mediante distintas actividades:
+
+- Exploración y saqueo de localizaciones.
+- Venta de objetos y recursos.
+- Realización de trabajos.
+- Cumplimiento de misiones.
+
+La economía deberá permitir que los jugadores obtengan dinero mediante diferentes estilos de juego, sin obligarlos a repetir una única actividad.
+
+10. Decisiones confirmadas y pendientes
+
+Confirmado:
+
+- Simulación híbrida del mundo.
+- Encuentros dinámicos con supervivientes.
+- NPC con reacciones según personalidad y circunstancias.
+- Grupos humanos persistentes.
+- Consecuencias por matar, dejar inconsciente o perdonar.
+- Memoria individual y colectiva de NPC.
+- Economía basada en dinero, trueque y recursos.
+- Moneda denominada Chapas.
+- Chapas de igual valor.
+- Creación de la moneda por una comunidad grande y expansión mediante una alianza.
+- Diseño de tapones metálicos rojos con franjas blancas.
+
+Pendiente:
+
+- Determinar cómo se organizan los precios y las transacciones en detalle.
+- Definir el funcionamiento de los comerciantes.
+- Establecer cómo se relacionan económicamente las distintas comunidades.
+- Diseñar las interfaces de comercio.
+- Definir la historia y organización de la comunidad que creó las Chapas.
+
+Nota: El diseño del mercado físico alrededor del ayuntamiento queda pendiente de desarrollar en otro bloque. Este documento no establece todavía su distribución ni sus instalaciones.
+
+DIRECTRICES DE DESARROLLO — BLOQUE 121-130
+
+Economía, Chapas y comercio
+
+1. Moneda del mundo
+
+La moneda principal será una moneda física nueva surgida después del apocalipsis, llamada Chapas.
+
+Características:
+
+- Tapones metálicos rojos con franjas blancas.
+- Diseño reconocible, inspirado en tapones de bebidas populares, sin reproducir logotipos comerciales.
+- Todas las Chapas tendrán exactamente el mismo valor.
+- No existirán denominaciones diferentes.
+
+2. Origen de las Chapas
+
+- Una comunidad grande creó originalmente esta moneda.
+- Posteriormente, varios asentamientos formaron una alianza comercial.
+- La alianza extendió el uso de las Chapas.
+- Con el tiempo, se convirtieron en una moneda de referencia en buena parte de la región.
+
+3. Obtención de dinero
+
+Los jugadores podrán conseguir Chapas mediante:
+
+- Exploración de edificios, vehículos y comercios abandonados.
+- Venta de objetos y recursos.
+- Trabajos para otros supervivientes.
+- Misiones y encargos.
+
+También existirá el trueque.
+
+4. Comerciantes
+
+Habrá tres clases:
+
+- Comerciantes fijos en asentamientos.
+- Comerciantes ambulantes que viajan entre comunidades.
+- Comerciantes ocasionales que aparecen en campamentos y carreteras.
+
+Cada comerciante tendrá:
+
+- Personalidad propia.
+- Especialidad comercial.
+- Inventario dinámico.
+- Mercancías que cambian según sus viajes, compras, ventas y disponibilidad.
+
+5. Continuidad de los negocios
+
+Si un comerciante muere o desaparece, otro NPC podrá ocupar su puesto y continuar el negocio.
+
+Los negocios no dependerán necesariamente de una única persona.
+
+6. Incorporación de comerciantes
+
+Podrán llegar:
+
+- Espontáneamente desde otros asentamientos.
+- Por invitación o convencimiento de los jugadores.
+- Mediante misiones y acontecimientos.
+
+7. Seguridad comercial
+
+Los comerciantes podrán sufrir:
+
+- Ataques de zombis.
+- Robos de grupos humanos.
+- Pérdidas de mercancías.
+- Desapariciones durante sus viajes.
+
+Los jugadores podrán organizar escoltas y protegerlos.
+
+8. Rutas comerciales
+
+El sistema combinará rutas habituales con cambios dinámicos.
+
+- Los comerciantes tendrán rutas frecuentes.
+- Podrán modificar sus recorridos ante amenazas.
+- Podrán descubrir rutas alternativas.
+- Algunos caminos podrán quedar bloqueados.
+- Los jugadores podrán recuperar y proteger las rutas.
+
+Desde el asentamiento se podrá:
+
+- Mantener las rutas funcionando automáticamente.
+- Asignar habitantes a vigilancia y mantenimiento.
+- Organizar expediciones para despejar caminos.
+- Recuperar rutas bloqueadas.
+
+9. Reputación comercial
+
+La reputación comercial permitirá:
+
+- Desbloquear productos especiales.
+- Acceder a comerciantes poco habituales.
+- Conseguir mercancías difíciles de encontrar.
+- Descubrir oportunidades comerciales exclusivas.
+
+10. Decisiones pendientes
+
+- Elegir el nombre de la comunidad que creó las Chapas.
+- Diseñar el símbolo oficial de la moneda.
+- Definir el equilibrio económico y los precios.
+- Desarrollar las especialidades de los comerciantes.
+- Establecer los detalles de la alianza comercial.
+- Diseñar las interfaces de comercio y gestión de rutas.
+
+IMPORTANTE: Este documento recoge exclusivamente las decisiones de las preguntas 121-130. No sustituye los documentos anteriores del proyecto.
+
+Directrices de desarrollo — Liderazgo y relaciones entre asentamientos
+
+Bloque de preguntas 131-140
+
+1. Influencia regional
+
+El asentamiento podrá convertirse progresivamente en uno de los más influyentes de la región.
+
+Su crecimiento dependerá de:
+
+- Economía y comercio.
+- Alianzas y diplomacia.
+- Seguridad de rutas comerciales.
+- Protección y ayuda a otras comunidades.
+
+La influencia no será automática: deberá ganarse mediante las decisiones y acciones de los jugadores.
+
+2. Relaciones entre asentamientos
+
+Cada comunidad tendrá una relación independiente con nuestro asentamiento.
+
+Además:
+
+- Existirá una reputación general.
+- Cada asentamiento tendrá su propia opinión sobre nosotros.
+- Los asentamientos mantendrán relaciones entre ellos.
+- Podrán establecer alianzas, rivalidades, acuerdos comerciales y conflictos.
+- El mundo político podrá cambiar aunque los jugadores no intervengan.
+
+3. Conflictos regionales
+
+Los conflictos podrán comenzar de distintas maneras y evolucionar con el tiempo.
+
+Se contemplan tres categorías:
+
+Económicos
+
+- Bloqueos comerciales.
+- Robos de mercancías.
+- Sabotajes.
+- Disputas por recursos.
+
+Diplomáticos
+
+- Amenazas.
+- Negociaciones.
+- Rupturas de alianzas.
+- Declaraciones de hostilidad.
+
+Militares
+
+- Ataques.
+- Asedios.
+- Enfrentamientos.
+- Guerras abiertas.
+
+Un conflicto económico o diplomático podrá terminar escalando hasta convertirse en una guerra.
+
+4. Libertad de los jugadores
+
+Los jugadores podrán decidir cómo intervenir:
+
+- Mantenerse neutrales.
+- Apoyar económicamente a un bando.
+- Participar directamente en misiones y enfrentamientos.
+- Negociar acuerdos de paz.
+- Romper alianzas.
+- Traicionar acuerdos.
+- Aprovechar oportunidades surgidas de los conflictos.
+
+Las decisiones deberán tener consecuencias sobre la reputación, el comercio y las relaciones futuras.
+
+5. Liderazgo de Diego y Mel
+
+Diego y Mel dirigirán conjuntamente el asentamiento.
+
+Ambos tendrán autoridad y participarán en las decisiones importantes.
+
+Cuando exista un desacuerdo importante entre ellos y no consigan llegar a un consenso, Diego tendrá la última palabra.
+
+Esto podrá generar conflictos narrativos y diferencias de opinión entre ambos personajes.
+
+6. Relación con los habitantes
+
+Los habitantes podrán expresar desacuerdos con las decisiones de Diego y Mel, pero tendrán que acatar las órdenes.
+
+El sistema deberá reflejar el descontento mediante:
+
+- Conversaciones.
+- Comentarios entre habitantes.
+- Cambios en las relaciones personales.
+- Reacciones durante las actividades cotidianas.
+
+No se establece en este bloque que los habitantes puedan organizar protestas o abandonar automáticamente el asentamiento por estar en desacuerdo.
+
+7. Participación de la comunidad
+
+Los habitantes tendrán capacidad para participar activamente en el desarrollo del asentamiento.
+
+Podrán:
+
+- Sugerir mejoras.
+- Comunicar necesidades.
+- Presentar proyectos concretos.
+- Solicitar recursos.
+- Organizar reuniones.
+- Plantear problemas colectivos.
+- Proponer nuevas instalaciones y actividades.
+
+Diego y Mel conservarán la decisión final sobre las propuestas.
+
+8. Consejo provisional
+
+Cuando Diego y Mel estén fuera del asentamiento, se formará un consejo provisional compuesto por varios habitantes.
+
+Sus funciones serán:
+
+- Coordinar las necesidades de la comunidad.
+- Organizar tareas y recursos.
+- Atender problemas cotidianos.
+- Coordinar la seguridad.
+- Mantener el funcionamiento general del asentamiento.
+
+El consejo permitirá que la comunidad continúe funcionando durante las expediciones de los protagonistas.
+
+Las decisiones importantes seguirán correspondiendo a Diego y Mel cuando estén presentes.
+
+9. Restricción de continuidad: Nathan Sullivan
+
+Nathan Sullivan pertenece al grupo de Irene.
+
+No debe aparecer como responsable ni dirigente del asentamiento de Diego y Mel antes del reencuentro con Irene.
+
+Su incorporación a la historia y cualquier posible función posterior deberán desarrollarse cuando llegue ese momento narrativo.
+
+10. Pendientes de desarrollo
+
+- Definir cómo se calcula la reputación general y la reputación individual.
+- Diseñar las interfaces de diplomacia.
+- Determinar cómo se producen y resuelven los conflictos entre asentamientos.
+- Definir cómo se eligen los integrantes del consejo provisional.
+- Establecer qué decisiones puede tomar el consejo sin autorización.
+- Diseñar las reuniones y propuestas de los habitantes.
+- Definir las consecuencias políticas y económicas de las decisiones de Diego y Mel.
+
+DIRECTRICES DE DESARROLLO
+
+Actividades del mundo abierto
+
+Bloque de preguntas 141-150 — Versión 1.1
+
+1. Variedad de actividades
+
+El mundo abierto ofrecerá actividades variadas para evitar que la exploración se vuelva repetitiva.
+
+Categorías confirmadas:
+
+- Exploración de edificios y localizaciones abandonadas.
+- Supervivencia y búsqueda de recursos.
+- Encuentros con supervivientes.
+- Rescates, intercambios y conflictos humanos.
+- Acontecimientos inesperados.
+- Actividades de vehículos y recuperación de piezas.
+- Pesca, caza, agricultura, cocina y descanso.
+- Historias ambientales y descubrimientos especiales.
+
+Se podrán añadir nuevas categorías durante el desarrollo.
+
+2. Descubrimiento de actividades
+
+Las actividades podrán descubrirse de distintas maneras:
+
+- Algunas aparecerán directamente en el mapa.
+- Otras se encontrarán explorando.
+- Algunas llegarán mediante rumores y conversaciones.
+- También habrá pistas en documentos, fotografías, mapas y señales de radio.
+
+No todas estarán disponibles desde el principio.
+
+Algunas podrán desaparecer, cambiar o resolverse si los jugadores tardan demasiado en acudir.
+
+3. Actividades dinámicas y repetibles
+
+Se combinarán actividades únicas, diseñadas manualmente, con actividades dinámicas que puedan repetirse con variaciones.
+
+Las actividades repetibles deberán tener consecuencias y evolucionar según las decisiones de los jugadores.
+
+Ejemplos:
+
+- Rutas de abastecimiento que dejan de ser seguras.
+- Comerciantes que se convierten en contactos habituales.
+- Zonas que vuelven a llenarse de zombis.
+- Grupos humanos que cambian de ubicación.
+- Nuevas oportunidades creadas por decisiones anteriores.
+
+Evitar misiones repetitivas sin contexto.
+
+4. Dificultad y recompensas por zonas
+
+La dificultad y las recompensas dependerán de la localización.
+
+- Zonas rurales: recursos básicos, pequeñas historias y amenazas moderadas.
+- Pueblos y zonas residenciales: exploración, supervivientes y suministros.
+- Zonas industriales y comerciales: materiales, herramientas y maquinaria valiosa.
+- Zonas urbanas peligrosas: actividades complejas, riesgos elevados y mejores recompensas.
+- Localizaciones especiales: instalaciones ocultas y desafíos únicos.
+
+La dificultad no dependerá únicamente de la cantidad de zombis. También influirán los accesos, los recursos, las amenazas humanas y las condiciones del lugar.
+
+5. Preparación de expediciones
+
+Las actividades más complicadas podrán exigir preparación previa.
+
+Los jugadores podrán necesitar:
+
+- Herramientas y equipamiento.
+- Comida y agua.
+- Suministros médicos.
+- Vehículos y combustible.
+- Compañeros adecuados.
+- Información sobre accesos y rutas.
+- Planificación de la salida y posibles alternativas.
+
+No todas las actividades tendrán estos requisitos.
+
+6. Generación de actividades
+
+Se utilizará un sistema híbrido:
+
+- Actividades diseñadas manualmente.
+- Acontecimientos generados dinámicamente.
+- Actividades coherentes con la historia de cada localización.
+- Eventos condicionados por el estado del mundo y la época.
+- Situaciones modificadas por las decisiones de los jugadores.
+
+El sistema debe evitar generar acontecimientos absurdos o repetitivos.
+
+7. Actividades de larga duración
+
+Algunas actividades se desarrollarán durante varios días.
+
+Habrá:
+
+- Actividades divididas en varias etapas.
+- Acontecimientos persistentes que continúan mientras los jugadores están lejos.
+- Grupos que se desplazan y toman decisiones.
+- Situaciones que pueden cambiar antes de que los jugadores regresen.
+
+Las decisiones de los jugadores podrán modificar los resultados.
+
+8. Fracaso y consecuencias
+
+Las actividades podrán fracasar.
+
+Las consecuencias podrán incluir:
+
+- Supervivientes que no consiguen ser rescatados.
+- Grupos que abandonan una zona.
+- Comerciantes que desaparecen.
+- Localizaciones que cambian de manos.
+- Pérdida de recursos y oportunidades.
+- Aparición de nuevos acontecimientos derivados del fracaso.
+
+Algunas oportunidades desaparecerán definitivamente.
+
+El fracaso nunca deberá bloquear la historia principal ni impedir continuar la partida.
+
+9. Actividades ocultas
+
+Algunas historias especiales no aparecerán como misiones marcadas.
+
+Los jugadores deberán relacionar pistas obtenidas mediante:
+
+- Exploración.
+- Conversaciones.
+- Rumores.
+- Documentos.
+- Fotografías.
+- Mapas.
+- Señales de radio.
+
+El objetivo es premiar la curiosidad, la observación y la investigación.
+
+10. Cooperativo de 1 a 4 jugadores
+
+Todas las actividades deberán diseñarse teniendo en cuenta la experiencia individual y cooperativa, con las excepciones que se indiquen expresamente.
+
+El sistema adaptará:
+
+- Dificultad.
+- Número y comportamiento de amenazas.
+- Situaciones y acontecimientos.
+- Tareas simultáneas.
+- Interacciones y diálogos.
+- Participación de NPC.
+
+El cooperativo podrá ofrecer situaciones que aprovechen la coordinación.
+
+11. Sistema de iconos de compatibilidad
+
+Cada actividad tendrá un indicador visual que permita conocer su compatibilidad antes de iniciarla.
+
+Icono de un jugador:
+
+- Indica que la actividad está diseñada exclusivamente para una persona.
+- No permitirá iniciar esa actividad en cooperativo.
+
+Icono cooperativo:
+
+- Indica que la actividad admite de 1 a 4 jugadores.
+- Podrá realizarse individualmente o acompañado.
+- Su dificultad y acontecimientos se adaptarán al número de participantes.
+
+Ubicación de los iconos:
+
+- En el mapa, junto al marcador de la actividad.
+- En la descripción de la actividad.
+- En el menú o registro de actividades.
+
+El jugador deberá poder identificar rápidamente si puede realizar una actividad con sus compañeros.
+
+No se utilizarán iconos ambiguos: cada uno tendrá un significado claro y constante en toda la interfaz.
+
+12. Requisitos generales de diseño
+
+- Evitar llenar el mapa de iconos y tareas.
+- Priorizar actividades con contexto y consecuencias.
+- Mantener coherencia con la historia de cada localización.
+- Evitar que las actividades dinámicas parezcan generadas artificialmente.
+- Permitir que el mundo evolucione sin intervención directa.
+- Mantener recompensas proporcionales a la dificultad y al riesgo.
+- Dar libertad al jugador para explorar y descubrir contenido.
+- Mostrar siempre la compatibilidad individual o cooperativa de cada actividad.
+
+13. Pendientes de desarrollo
+
+- Diseñar la interfaz para descubrir y seguir actividades.
+- Definir cómo se muestran los acontecimientos temporales.
+- Establecer los criterios de dificultad y recompensas por zonas.
+- Diseñar las categorías de actividades únicas y repetibles.
+- Determinar cómo se guardan y actualizan los acontecimientos persistentes.
+- Definir cómo se adapta cada actividad a 1, 2, 3 o 4 jugadores.
+- Diseñar los iconos definitivos de compatibilidad.
+
+DIRECTRICES DE DESARROLLO — ARMAS Y SISTEMA DE COMBATE
+
+Bloque de decisiones 161-170 | Versión 1.0
+
+1. Variedad de armas
+
+El juego contará con una variedad amplia de armas:
+
+- Armas cuerpo a cuerpo.
+- Armas de fuego.
+- Armas especiales.
+- Objetos improvisados utilizables como armas.
+
+Todas deberán tener diferencias funcionales y visuales.
+
+2. Modificaciones de armas
+
+Tanto las armas de fuego como las armas blancas podrán modificarse.
+
+Las modificaciones podrán cambiar:
+
+- Apariencia.
+- Características de funcionamiento.
+- Manejo.
+- Ventajas y desventajas.
+
+Ninguna modificación deberá ser una mejora universal que convierta una configuración en la mejor opción para todas las situaciones.
+
+3. Obtención de modificaciones
+
+Habrá cuatro vías principales:
+
+1. Encontrar modificaciones explorando.
+2. Fabricarlas utilizando materiales y herramientas.
+3. Comprarlas o intercambiarlas con comerciantes.
+4. Conseguir modificaciones especiales mediante actividades, misiones y descubrimientos concretos.
+
+Algunas modificaciones serán exclusivas de determinadas actividades o localizaciones.
+
+4. Fabricación avanzada
+
+La fabricación utilizará un sistema completo:
+
+- Bancos de trabajo construibles y mejorables.
+- Materiales y herramientas necesarios.
+- Diferentes niveles de conocimientos de los supervivientes.
+- Habitantes especializados que podrán realizar determinados trabajos.
+- Instalaciones mejoradas para acceder a fabricaciones más complejas.
+
+Los jugadores también podrán fabricar cuando dispongan de los conocimientos, herramientas e instalaciones necesarios.
+
+5. Combate cuerpo a cuerpo
+
+Cada arma tendrá características propias:
+
+- Alcance.
+- Velocidad.
+- Peso.
+- Potencia.
+- Animaciones y movimientos específicos.
+- Ataques rápidos, fuertes y movimientos especiales.
+
+El manejo también dependerá del estado físico, equipamiento y habilidades del personaje.
+
+6. Resistencia durante el combate
+
+Las siguientes acciones consumirán resistencia:
+
+- Ataques.
+- Esquivas.
+- Bloqueos.
+
+Correr no consumirá resistencia dentro de este sistema de combate.
+
+La recuperación será rápida cuando el personaje deje de realizar acciones exigentes. Al agotarse, tendrá dificultades temporales para combatir eficazmente.
+
+7. Enfrentamientos contra grupos
+
+El combate deberá contemplar situaciones dinámicas:
+
+- Los zombis podrán rodear al jugador.
+- Podrán agarrar y dificultar sus movimientos.
+- El número de enemigos aumentará el peligro.
+- El entorno influirá en los enfrentamientos.
+- Los jugadores cooperativos podrán ayudarse y coordinarse.
+
+No todos los enfrentamientos estarán guionizados.
+
+8. Percepción de los zombis
+
+Los zombis utilizarán tres sistemas principales de percepción:
+
+- Vista.
+- Oído.
+- Proximidad.
+
+Sus capacidades podrán variar según el tipo de zombi.
+
+9. Comportamiento tras detectar al jugador
+
+Cuando detecten a un superviviente, los zombis podrán:
+
+- Investigar el lugar donde han percibido algo.
+- Perseguir al jugador cuando confirmen su presencia.
+- Reaccionar ante obstáculos y cambios del entorno.
+- Alertar a otros zombis cercanos mediante sonidos y comportamientos.
+
+También deberán poder perder el rastro del jugador dependiendo de las circunstancias.
+
+10. Sistema de heridas
+
+Se utilizará un sistema sencillo y comprensible, sin simulación médica excesivamente compleja.
+
+Categorías generales:
+
+- Heridas leves.
+- Heridas moderadas.
+- Heridas graves.
+
+Las heridas podrán afectar temporalmente al movimiento y al combate. Las más graves requerirán atención y recuperación.
+
+11. Armas de fuego
+
+Cada arma tendrá un comportamiento diferenciado:
+
+- Retroceso.
+- Dispersión.
+- Manejo.
+- Consumo de munición.
+
+La munición será limitada y deberá administrarse.
+
+Los disparos generarán ruido que podrá atraer zombis y alertar a grupos humanos.
+
+El manejo dependerá de las características del arma, sus modificaciones y las habilidades del personaje.
+
+12. Requisitos generales
+
+- Mantener coherencia entre combate individual y cooperativo.
+- Adaptar los controles a PC, mando y móvil.
+- Conseguir que cada tipo de arma tenga identidad propia.
+- Evitar que el combate se convierta en una experiencia de acción exagerada.
+- Priorizar un estilo de supervivencia tenso y realista.
+- Mantener el equilibrio entre dificultad, accesibilidad y diversión.
+
+DECISIONES PENDIENTES
+
+- Catálogo definitivo de armas.
+- Lista concreta de modificaciones.
+- Animaciones y controles específicos.
+- Valores de resistencia y recuperación.
+- Diferencias concretas entre tipos de zombis.
+- Tratamientos y tiempos de recuperación de las heridas.
+- Interfaz de combate adaptada a cada plataforma.
+
+DIRECTRICES DE DESARROLLO — GRUPOS HUMANOS Y DIPLOMACIA
+
+Bloque de decisiones 171-180 | Versión 1.0
+
+1. Comportamiento de grupos humanos hostiles
+
+Los grupos humanos tendrán actividades propias y no existirán únicamente para atacar al jugador.
+
+Podrán:
+
+- Patrullar territorios y carreteras.
+- Saquear edificios y asentamientos abandonados.
+- Vigilar zonas que consideran suyas.
+- Preparar emboscadas.
+- Perseguir a otros supervivientes.
+
+Sus actividades podrán cambiar según las amenazas y oportunidades.
+
+2. Reacciones de supervivientes desconocidos
+
+Los supervivientes tendrán comportamientos diferentes según su personalidad, grupo y circunstancias.
+
+Podrán:
+
+- Mostrarse amistosos, desconfiados o agresivos.
+- Negociar e intercambiar recursos.
+- Mentir u ocultar información.
+- Pedir ayuda.
+- Aprovecharse de los jugadores.
+- Fingir amistad para conseguir sus objetivos.
+
+3. Libertad de interacción
+
+Los jugadores podrán resolver encuentros humanos de diferentes maneras:
+
+- Dialogar y negociar.
+- Combatir.
+- Evitar enfrentamientos mediante el sigilo.
+- Intercambiar recursos.
+- Intimidar o convencer.
+- Engañar.
+- Establecer alianzas.
+- Liberar prisioneros.
+- Resolver conflictos mediante decisiones.
+
+Las diferentes soluciones podrán producir consecuencias a corto y largo plazo.
+
+4. Sistema de reputación
+
+Cada asentamiento tendrá una reputación independiente respecto a los jugadores.
+
+La reputación podrá verse afectada por:
+
+- Ayudar a una comunidad.
+- Robar recursos.
+- Traicionar acuerdos.
+- Causar problemas.
+- Cumplir compromisos.
+- Participar en conflictos.
+
+Podrá influir en:
+
+- Comercio.
+- Acceso a determinados lugares.
+- Misiones disponibles.
+- Relaciones diplomáticas.
+- Trato de los habitantes.
+
+5. Delitos y normas de los asentamientos
+
+Cada comunidad tendrá sus propias normas.
+
+El sistema contemplará:
+
+- Testigos.
+- Denuncias.
+- Investigaciones.
+- Acusaciones.
+- Reconocimiento de los responsables.
+- Castigos proporcionales.
+- Pérdida de privilegios.
+- Posibles expulsiones.
+
+La expulsión será una medida excepcional, reservada para infracciones muy graves. Los conflictos menores no deberán provocar automáticamente la expulsión.
+
+6. Sistema de prisioneros y cautivos
+
+Los prisioneros serán personajes completos, con personalidad, relaciones, intereses y objetivos.
+
+Los jugadores podrán:
+
+- Encontrar y liberar prisioneros.
+- Capturar enemigos.
+- Mantenerlos bajo custodia.
+- Hablar y negociar con ellos.
+- Intercambiarlos.
+- Obtener información.
+- Intentar incorporarlos al asentamiento.
+
+Los prisioneros podrán cooperar, engañar, resistirse o intentar escapar. Su comportamiento dependerá de su personalidad, lealtades, experiencias y trato recibido.
+
+7. Sistema de alianzas
+
+Los grupos y asentamientos podrán establecer:
+
+- Alianzas diplomáticas.
+- Pactos comerciales.
+- Ayuda militar.
+- Acuerdos de protección mutua.
+- Intercambio de recursos e información.
+- Tratados con obligaciones y condiciones.
+
+Los acuerdos podrán romperse o ser traicionados, generando consecuencias en las relaciones regionales.
+
+8. Evolución independiente de grupos humanos
+
+Los grupos evolucionarán aunque los jugadores no estén cerca.
+
+Podrán:
+
+- Crecer o perder integrantes.
+- Cambiar de ubicación.
+- Tener conflictos internos.
+- Cambiar de líder.
+- Conquistar territorios.
+- Dividirse en facciones.
+- Fusionarse con otros grupos.
+- Desaparecer.
+
+Sus decisiones podrán modificar el equilibrio de poder de toda la región.
+
+9. Muerte del líder y sucesión
+
+La muerte de un líder podrá provocar diferentes situaciones:
+
+- Sucesión por otro integrante.
+- Disputas por el liderazgo.
+- División del grupo.
+- Abandono de integrantes.
+- Transformación de los objetivos y comportamiento del grupo.
+
+La reacción dependerá de la personalidad y las relaciones de sus integrantes. No todos los grupos tendrán una sucesión idéntica.
+
+10. Memoria de relaciones con los jugadores
+
+Los grupos recordarán acontecimientos importantes:
+
+- Ataques y enfrentamientos.
+- Ayudas y rescates.
+- Alianzas y acuerdos.
+- Traiciones y conflictos.
+- Favores y deudas pendientes.
+
+Estos recuerdos influirán en futuros encuentros, conversaciones y relaciones.
+
+No todos los integrantes tendrán necesariamente la misma opinión sobre los jugadores.
+
+REQUISITOS GENERALES
+
+- Los grupos humanos deben sentirse como comunidades independientes, no como enemigos estáticos.
+- Las decisiones deben generar consecuencias persistentes.
+- El mundo debe poder evolucionar sin intervención directa del jugador.
+- Las relaciones deberán funcionar tanto en solitario como en cooperativo.
+- Las acciones de los distintos jugadores deberán quedar registradas de manera coherente para evitar contradicciones en reputación y memoria.
+- Evitar que todas las comunidades tengan comportamientos y estructuras idénticos.
+
+DECISIONES PENDIENTES
+
+- Número y tipos de grupos humanos.
+- Sistemas concretos de patrullaje y territorios.
+- Duración y condiciones de las alianzas.
+- Procedimientos de negociación.
+- Funcionamiento detallado de la custodia de prisioneros.
+- Reglas de sucesión y liderazgo.
+- Alcance de la memoria individual de los NPC.
+- Interfaz para consultar reputación y relaciones.
+
+DIRECTRICES DE DESARROLLO — SUPERVIVENCIA Y NECESIDADES
+
+Bloque de decisiones 181-190 | Versión 1.0
+
+1. Alimentación
+
+Sistema detallado, pero accesible.
+
+- Cada alimento tendrá propiedades nutricionales y aportará distinta cantidad de energía.
+- Existirán alimentos frescos, enlatados, cocinados y preparados.
+- La alimentación influirá en el estado general del personaje.
+- La variedad alimentaria tendrá importancia.
+
+2. Sed e hidratación
+
+- Existirá una barra de sed que disminuirá progresivamente.
+- Cada bebida recuperará una cantidad diferente de hidratación.
+- El agua será una de las principales fuentes de hidratación.
+- Otras bebidas podrán aportar hidratación en cantidades distintas.
+- No se incluirá inicialmente un sistema complejo de contaminación o purificación.
+
+3. Sueño
+
+No habrá una necesidad obligatoria de dormir.
+
+El jugador podrá dormir voluntariamente para controlar el horario:
+
+- Elegir una hora concreta para despertarse.
+- Pasar de la noche a la mañana.
+- Dormir durante varias horas.
+- Planificar expediciones según la hora del día.
+
+No habrá penalizaciones por permanecer despierto.
+
+4. Recuperación por descanso
+
+No existirá un sistema de recuperación mediante descanso.
+
+- Sentarse o tumbarse no restaurará estadísticas.
+- Las camas y sofás serán elementos interactivos y ambientales.
+- Dormir servirá exclusivamente para controlar la hora del día.
+
+5. Temperatura y vestimenta
+
+La ropa tendrá una función práctica.
+
+- La vestimenta deberá adaptarse al frío, al calor y a las estaciones.
+- La ropa inadecuada podrá afectar al estado del personaje.
+- El jugador podrá encontrar y cambiar prendas durante la exploración.
+- La elección de ropa tendrá importancia tanto funcional como visual.
+
+6. Lluvia y ropa mojada
+
+- La ropa podrá mojarse por la lluvia o el contacto con el agua.
+- La ropa mojada influirá en la temperatura corporal.
+- Se secará progresivamente con el paso del tiempo.
+- No se necesitarán instalaciones especiales para secarla.
+
+7. Enfermedades e intoxicaciones
+
+Se incluirán enfermedades y problemas relacionados con el consumo de alimentos y bebidas en mal estado.
+
+- Enfermedades.
+- Intoxicaciones.
+- Problemas derivados de una alimentación inadecuada.
+- Medicamentos y tratamientos específicos.
+- Consecuencias temporales sobre el personaje.
+
+No se desarrollará un simulador médico excesivamente complejo.
+
+8. Higiene
+
+Sistema exclusivamente visual.
+
+- El personaje y su ropa podrán acumular barro, polvo y manchas.
+- La suciedad se reflejará en el modelo 3D.
+- No habrá penalizaciones ni consecuencias por falta de higiene.
+
+9. Conservación de alimentos
+
+Los alimentos tendrán diferentes tiempos de conservación.
+
+- Los frescos se estropearán antes.
+- Los enlatados y envasados durarán más.
+- Se podrán utilizar frigoríficos y congeladores.
+- El almacenamiento adecuado prolongará la conservación.
+- La electricidad del asentamiento será importante para mantener funcionando estos sistemas.
+
+10. Cocina y preparación de alimentos
+
+Sistema sencillo de recetas e ingredientes combinables.
+
+- Los jugadores podrán combinar ingredientes.
+- Existirán recetas que podrán descubrirse durante la exploración.
+- Se podrá cocinar en fogatas y cocinas disponibles.
+- Los platos tendrán diferentes propiedades nutricionales.
+- La interfaz tendrá pocos pasos y controles cómodos.
+
+11. Requisitos de diseño para móviles
+
+La supervivencia debe aportar profundidad sin convertirse en una carga administrativa.
+
+- Menús claros y compactos.
+- Acciones rápidas.
+- Pocas pantallas innecesarias.
+- Controles táctiles cómodos.
+- Sistemas fáciles de comprender.
+- Mantener las mismas posibilidades principales en PC, mando y móvil.
+
+DECISIONES PENDIENTES
+
+- Valores de hambre y sed.
+- Propiedades nutricionales de los alimentos.
+- Duración de conservación de cada categoría.
+- Efectos concretos de la temperatura.
+- Catálogo de enfermedades y medicamentos.
+- Lista inicial de recetas.
+- Funcionamiento detallado de la cocina en cooperativo.
+
+DIRECTRICES DE DESARROLLO — VEHÍCULOS, CONDUCCIÓN Y TRANSPORTE
+
+Bloque de preguntas 191-200
+
+1. Variedad de vehículos
+
+El juego contará con diferentes tipos de vehículos:
+
+- Coches.
+- Furgonetas.
+- Motocicletas.
+- Camiones.
+- Autobuses.
+- Tractores.
+- Vehículos agrícolas.
+- Vehículos especiales que podrán descubrirse explorando.
+
+Cada tipo tendrá características y utilidades propias.
+
+2. Estado mecánico
+
+Los vehículos podrán presentar problemas relativamente sencillos:
+
+- Falta de combustible.
+- Batería descargada.
+- Neumáticos dañados.
+- Piezas faltantes.
+- Averías mecánicas.
+
+Las reparaciones deberán ser accesibles y comprensibles, sin convertir el juego en un simulador mecánico complejo.
+
+3. Combustible
+
+Cada vehículo tendrá su propio depósito.
+
+- El combustible disminuirá al conducir.
+- Será necesario repostar.
+- Se podrá encontrar combustible explorando gasolineras, edificios y vehículos abandonados.
+- No se implementará inicialmente una simulación compleja de tipos de combustible.
+
+4. Sistema de conducción
+
+Se utilizará una conducción intermedia:
+
+- Controles accesibles.
+- Diferencias de comportamiento entre vehículos.
+- Peso, velocidad, frenado y maniobrabilidad tendrán importancia.
+- El terreno también influirá en la conducción.
+
+5. Daños en vehículos
+
+Los daños afectarán al funcionamiento:
+
+- Daños leves: pequeñas penalizaciones.
+- Daños moderados: pérdida de velocidad y control.
+- Daños graves: conducción muy complicada.
+- Daños críticos: el vehículo quedará inmovilizado y no podrá avanzar hasta ser reparado.
+
+6. Modificación de plazas
+
+Algunos vehículos podrán modificarse para:
+
+- Añadir plazas para pasajeros.
+- Retirar asientos para ganar espacio de carga.
+
+No todos los vehículos permitirán estas modificaciones.
+
+7. Almacenamiento
+
+Los vehículos tendrán capacidad de almacenamiento y podrán ampliarse mediante modificaciones.
+
+Las mejoras permitirán adaptar los vehículos a distintas necesidades de transporte.
+
+8. Vehículos abandonados
+
+El mundo tendrá una combinación de:
+
+- Vehículos listos para conducir.
+- Vehículos que necesitan combustible.
+- Vehículos que requieren reparaciones.
+- Vehículos incompletos que sirven como fuente de piezas.
+
+Continuidad de la Harley-Davidson de Diego
+
+La Harley-Davidson Fat Boy gris oscuro metalizado de Diego deberá conservar su importancia narrativa.
+
+Al regresar a la casa del prólogo, el jugador podrá encontrarla y utilizarla, siempre que su estado permita recuperarla.
+
+Su aparición debe respetar la continuidad de la historia y no sentirse como un vehículo colocado artificialmente.
+
+9. Garaje y aparcamiento
+
+Los vehículos podrán aparcarse directamente en el asentamiento.
+
+Además, los jugadores podrán construir un garaje para:
+
+- Guardar vehículos.
+- Repararlos.
+- Modificarlos.
+- Organizarlos y mantenerlos.
+
+El garaje será una mejora útil, pero no obligatoria para conservar vehículos.
+
+10. Importancia de los vehículos
+
+Los vehículos tendrán un papel importante en:
+
+- Explorar el mundo.
+- Realizar expediciones.
+- Transportar recursos y suministros.
+- Conectar asentamientos.
+- Facilitar el comercio y los desplazamientos.
+
+No se obligará al jugador a depender siempre de un vehículo. La exploración a pie seguirá siendo viable.
+
+11. Dormir dentro de vehículos
+
+Los jugadores podrán utilizar determinados vehículos como refugio temporal para dormir.
+
+Esta mecánica tendrá riesgos:
+
+- No se garantizará una noche tranquila.
+- Podrán producirse encuentros y altercados mientras los jugadores descansan.
+- El riesgo dependerá de las circunstancias y de la zona donde se encuentre el vehículo.
+- Dormir dentro de un vehículo no equivaldrá a estar completamente protegido.
+
+El sistema deberá generar incertidumbre sin convertir cada descanso en un ataque obligatorio.
+
+---
+
+DECISIONES CONFIRMADAS
+
+- Amplia variedad de vehículos.
+- Reparaciones sencillas.
+- Depósito individual de combustible.
+- Conducción intermedia.
+- Los daños graves pueden inmovilizar vehículos.
+- Modificación de plazas en vehículos compatibles.
+- Ampliación del almacenamiento.
+- Vehículos utilizables, reparables y aprovechables para piezas.
+- Recuperación de la Harley-Davidson de Diego en la casa del prólogo.
+- Garaje construible y aparcamiento libre.
+- Vehículos importantes para la exploración y la economía.
+- Posibilidad de dormir dentro de vehículos con riesgos de altercados.
+
+PENDIENTE DE DESARROLLO TÉCNICO
+
+- Interfaz de combustible y estado mecánico.
+- Lista concreta de modificaciones disponibles.
+- Animaciones de entrada, salida, conducción y descanso.
+- Compatibilidad de vehículos con cooperativo.
+- Equilibrio entre capacidad de carga, plazas y modificaciones.
+- Sistema de encuentros durante el descanso.
+
+OBJETIVO: Crear un sistema de vehículos útil, entretenido y relativamente sencillo, que aporte libertad al mundo abierto sin exigir al jugador una gestión excesivamente complicada.
+
+DIRECTRICES DE DESARROLLO — TIEMPO, DESCANSO Y CLIMA
+
+Bloque de preguntas 201-210
+
+1. Descanso voluntario
+
+- Los personajes no tendrán una barra de sueño.
+- No sufrirán penalizaciones por no dormir.
+- Dormir será opcional y servirá para avanzar el tiempo hasta la hora deseada.
+- Se podrá descansar en lugares habilitados, como camas, sacos de dormir y determinados vehículos.
+- Durante el descanso podrán producirse altercados y encuentros inesperados.
+
+2. Ciclo de día y noche
+
+- El tiempo avanzará continuamente.
+- Existirá un ciclo completo de día y noche.
+- El jugador podrá acelerar el tiempo descansando.
+- Los NPC tendrán rutinas y actividades diferentes según la hora.
+- La interfaz permitirá consultar la hora actual.
+
+3. Comportamiento nocturno de los zombis
+
+- Algunos zombis serán más activos durante la noche.
+- La oscuridad dificultará detectar amenazas.
+- La capacidad de detección de los zombis dependerá de sus sentidos y variantes.
+- La noche cambiará las condiciones de exploración y desplazamiento.
+
+4. Iluminación
+
+Se podrán encontrar diferentes fuentes de iluminación:
+
+- Linternas de mano.
+- Lámparas portátiles.
+- Luces de camping.
+- Otras fuentes descubiertas durante la exploración.
+
+No será obligatorio implementar una gestión compleja de baterías.
+
+5. Clima y estaciones
+
+El juego tendrá un sistema meteorológico dinámico con:
+
+- Primavera, verano, otoño e invierno.
+- Lluvia, niebla, tormentas, viento y nieve.
+- Cambios de temperatura según estación, hora y zona.
+- Variaciones ambientales y visuales durante el año.
+
+6. Duración del día
+
+Un día completo durará 48 minutos reales.
+
+- Una hora de juego equivaldrá a 2 minutos reales.
+- El ciclo de día y noche será continuo.
+- Dormir permitirá adelantar el tiempo.
+
+7. Evolución de las estaciones
+
+- Las estaciones seguirán un calendario interno.
+- Tendrán una duración suficientemente larga.
+- Los cambios serán graduales.
+- Variarán la vegetación, temperatura y condiciones meteorológicas.
+
+8. Efectos de las estaciones sobre los asentamientos
+
+Las estaciones afectarán a:
+
+- Las actividades de los habitantes.
+- La construcción.
+- El comercio.
+- La disponibilidad de productos y las necesidades de los asentamientos.
+- La adaptación de la agricultura a las condiciones estacionales.
+
+9. Clima y vehículos
+
+El clima afectará a:
+
+- La conducción.
+- La visibilidad.
+- El estado y transitabilidad de los caminos.
+
+La lluvia y la nieve podrán dificultar los desplazamientos, sin implementar una simulación mecánica excesivamente compleja.
+
+10. Acontecimientos meteorológicos
+
+Se producirán acontecimientos ocasionales:
+
+- Tormentas que obliguen a buscar refugio.
+- Situaciones meteorológicas inesperadas que condicionen los viajes.
+- Decisiones entre esperar a que mejore el tiempo o continuar desplazándose.
+
+No se establece todavía un sistema de grandes transformaciones permanentes del mapa por fenómenos meteorológicos.
+
+---
+
+DECISIONES CONFIRMADAS
+
+- Descanso completamente voluntario.
+- Sin sistema de cansancio por falta de sueño.
+- Ciclo continuo de día y noche.
+- Comportamiento nocturno variable de los zombis.
+- Varias fuentes de iluminación.
+- Cuatro estaciones.
+- Día de 48 minutos reales.
+- Estaciones largas y cambios graduales.
+- Influencia del clima y las estaciones sobre asentamientos y vehículos.
+- Acontecimientos meteorológicos ocasionales.
+
+PENDIENTE DE DESARROLLO TÉCNICO
+
+- Calendario exacto y duración de cada estación.
+- Sistema de avance del tiempo durante el descanso.
+- Sincronización del tiempo y las estaciones en cooperativo.
+- Rutinas de NPC según horario y estación.
+- Equilibrio de la actividad nocturna de los zombis.
+- Optimización del clima, iluminación y vegetación para dispositivos móviles.
+
