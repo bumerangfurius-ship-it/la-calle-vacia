@@ -27,7 +27,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 
 ## Bloques que todavía hay que recuperar y documentar
 
-- **001–010:** comprobar si se llegó a realizar este bloque y localizar su documento original antes de darlo por existente o ausente.
+- **001–010 — PRÓLOGO:** según la aclaración del creador, este bloque corresponde al prólogo. Queda identificado como tal; falta recuperar y documentar su contenido completo para incorporarlo como `001-010.md`.
 - **211–220:** bloque en curso. La pregunta 212 (enfoque de la música) sigue pendiente de respuesta; no debe tratarse como decisión confirmada.
 
 ## Fuente histórica
