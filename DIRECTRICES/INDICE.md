@@ -31,6 +31,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [221–230](221-230.md) — Cooperativo, abandono de misiones, desconexiones, puntos de reaparición y recuperación de pertenencias.
 - [231–240](231-240.md) — Reaparición cooperativa, pérdida de equipamiento al morir y cuchillo de bolsillo permanente.
 - [246–255](246-255.md) — Dirección artística, materiales, iluminación, zombis, clima y ajustes gráficos para móviles.
+- [256–265](256-265.md) — Animaciones de personajes, zombis, combate, interacciones, desplazamiento y vehículos.
 
 ## Bloques que todavía hay que recuperar y documentar
 
