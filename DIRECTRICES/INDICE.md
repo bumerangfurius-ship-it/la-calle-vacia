@@ -29,6 +29,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [201–210](201-210.md) — Tiempo, descanso y clima.
 - [211–220](211-220.md) — Sistema de misiones: aparición, aceptación, registro, seguimiento, abandono y recompensas. La cuestión identificada como P211 en ese documento permanece pendiente de aclaración.
 - [221–230](221-230.md) — Cooperativo, abandono de misiones, desconexiones, puntos de reaparición y recuperación de pertenencias.
+- [231–240](231-240.md) — Reaparición cooperativa, pérdida de equipamiento al morir y cuchillo de bolsillo permanente.
 
 ## Bloques que todavía hay que recuperar y documentar
 
