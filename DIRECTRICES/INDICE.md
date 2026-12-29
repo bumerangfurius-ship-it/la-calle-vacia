@@ -2,16 +2,18 @@
 
 La carpeta contiene documentos independientes por bloques de diez preguntas. Cada archivo recoge exclusivamente las decisiones de ese bloque.
 
-## Bloques ya organizados desde el histórico
+## Bloques documentados
 
-- [021–030](021-030.md)
-- [041–050](041-050.md)
+- [011–020](011-020.md) — Capítulo 1: continuación del prólogo y planteamiento inicial de la búsqueda de una aldea.
+- [021–030](021-030.md) — Aldea y reconstrucción inicial.
+- [031–040](031-040.md) — Gestión y población del asentamiento. La referencia inicial a la escuela como centro de gestión queda sustituida por la decisión posterior del bloque 101–110: el ayuntamiento será el centro principal.
+- [041–050](041-050.md) — Defensas, ataques y amenazas.
 - [051–060](051-060.md)
 - [061–070](061-070.md)
 - [071–080](071-080.md)
 - [081–090](081-090.md)
 - [091–100](091-100.md)
-- [101–110](101-110.md)
+- [101–110](101-110.md) — Aldea definitiva y ayuntamiento.
 - [111–120](111-120.md)
 - [121–130](121-130.md) — incluye la corrección confirmada de la pregunta 130 a la opción 4.
 - [131–140](131-140.md)
@@ -24,10 +26,8 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 
 ## Bloques que todavía hay que recuperar y documentar
 
-- **011–020:** existe un documento de directrices de capítulo 1 en el historial del proyecto, pero debe recuperarse su contenido completo y separarse correctamente.
-- **031–040:** las decisiones están resumidas en el contexto del proyecto, pero falta recuperar/verificar el documento completo.
-- **151–160:** las decisiones están resumidas en el contexto del proyecto, pero falta recuperar/verificar el documento completo.
 - **001–010:** comprobar si se llegó a realizar este bloque y localizar su documento original antes de darlo por existente o ausente.
+- **151–160:** recuperar/verificar el documento completo de inventario, saqueo y equipamiento.
 - **211–220:** bloque en curso. La pregunta 212 (enfoque de la música) sigue pendiente de respuesta; no debe tratarse como decisión confirmada.
 
 ## Fuente histórica
