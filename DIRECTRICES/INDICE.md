@@ -7,7 +7,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 
 ## Bloques documentados
 
-- [011–020](011-020.md) — Capítulo 1: continuación del prólogo y planteamiento inicial de la búsqueda de una aldea.
+- [011–020](011-020.md) — Capítulo 1: carretera, gasolinera y explotación agrícola; la aldea definitiva se descubre al final del capítulo. Incluye corrección de continuidad confirmada el 29-12-2026.
 - [021–030](021-030.md) — Aldea y reconstrucción inicial.
 - [031–040](031-040.md) — Gestión y población del asentamiento. La referencia inicial a la escuela como centro de gestión queda sustituida por la decisión posterior del bloque 101–110: el ayuntamiento será el centro principal.
 - [041–050](041-050.md) — Defensas, ataques y amenazas.
