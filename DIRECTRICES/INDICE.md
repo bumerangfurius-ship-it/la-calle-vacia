@@ -31,7 +31,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 ## Bloques que todavía hay que recuperar y documentar
 
 - **001–010 — INICIO DEL DISEÑO DE LA HISTORIA:** corresponde a las primeras diez preguntas que diseñamos juntos justo después de terminar el prólogo. No es el prólogo en sí. Falta recuperar y documentar el contenido completo para incorporarlo como `001-010.md`.
-- **211–220:** bloque en curso. La pregunta 212 (enfoque de la música) sigue pendiente de respuesta; no debe tratarse como decisión confirmada.
+- [211–220](211-220.md) — Sistema de misiones: aparición, aceptación, diario/menú/mapa, ayudas de objetivos, abandono, recompensas y consecuencias. La pregunta 211 sobre cooperativo queda pendiente.
 
 ## Fuente histórica
 
