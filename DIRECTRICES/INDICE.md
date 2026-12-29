@@ -18,6 +18,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [121–130](121-130.md) — incluye la corrección confirmada de la pregunta 130 a la opción 4.
 - [131–140](131-140.md)
 - [141–150](141-150.md)
+- [151–160](151-160.md) — Inventario, saqueo y equipamiento.
 - [161–170](161-170.md)
 - [171–180](171-180.md)
 - [181–190](181-190.md)
@@ -27,7 +28,6 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 ## Bloques que todavía hay que recuperar y documentar
 
 - **001–010:** comprobar si se llegó a realizar este bloque y localizar su documento original antes de darlo por existente o ausente.
-- **151–160:** recuperar/verificar el documento completo de inventario, saqueo y equipamiento.
 - **211–220:** bloque en curso. La pregunta 212 (enfoque de la música) sigue pendiente de respuesta; no debe tratarse como decisión confirmada.
 
 ## Fuente histórica
