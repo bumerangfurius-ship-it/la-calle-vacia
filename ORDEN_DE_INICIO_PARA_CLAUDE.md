@@ -1,67 +1,47 @@
 # ORDEN DE INICIO PARA CLAUDE — LA CALLE VACÍA
 
 **Estado:** preparada; pendiente de ejecución cuando Claude tenga disponibilidad.
-**Objetivo:** recuperar y ordenar el diseño existente, convertirlo en una base de trabajo fiable y comenzar el desarrollo sin perder decisiones.
+**Objetivo:** continuar el proyecto desde la documentación verificada del repositorio, conservando las decisiones del creador y reduciendo lecturas y consumo de contexto innecesarios.
 
-## 1. Lectura obligatoria al regresar
+## 1. Lectura inicial eficiente
 
-Antes de hacer cualquier cambio, lee en este orden:
+Al comenzar:
+1. Lee `/CLAUDE.md`.
+2. Lee `/DIRECTRICES/INDICE.md`.
+3. Lee este documento.
+4. Abre únicamente los bloques y archivos relacionados con la primera tarea concreta.
 
-1. `/CLAUDE.md`
-2. `/DIRECTRICES/INDICE.md`
-3. `/DIRECTRICES/PROTOCOLO_DE_TRABAJO.md`
-4. El archivo histórico `/directrices`
-5. Este documento.
+No leas todos los documentos de directrices de una vez. No cargues el archivo histórico raíz `/directrices` salvo que la tarea sea recuperar o verificar una decisión histórica concreta. Consulta `/DIRECTRICES/PROTOCOLO_DE_TRABAJO.md` cuando vayas a documentar o corregir directrices.
 
-Comprueba la rama activa y el contenido actual del repositorio. No presupongas que el repositorio contiene código del juego: inspecciona qué existe realmente.
+Comprueba la rama activa y el contenido actual del repositorio. No presupongas que el repositorio contiene código del juego: inspecciona lo necesario para determinar qué existe realmente.
 
-## 2. Primera tarea: recuperar y ordenar todas las directrices
+## 2. Fuentes permitidas y continuidad
 
-El creador ha ido compartiendo directrices de diseño en conversaciones anteriores de Claude. Cuando esa conversación vuelva a estar disponible:
+- Utiliza como fuente principal los archivos de este repositorio y las instrucciones explícitas del creador que estén disponibles en la conversación actual.
+- No inventes información ni completes huecos con suposiciones, convenciones de otros juegos o recuerdos no verificables.
+- No afirmes que puedes consultar conversaciones anteriores si no están realmente disponibles.
+- Si el creador hace referencia a una decisión que no aparece en los archivos pertinentes ni en el contexto accesible, busca primero en el repositorio y, si sigue sin aparecer, pregúntale o déjala pendiente.
+- Las decisiones confirmadas deben guardarse en el bloque correspondiente para que futuras sesiones no dependan del historial del chat.
+- Respeta siempre la corrección explícita más reciente del creador.
 
-- Recupera las directrices originales de esa conversación y compáralas con el archivo histórico `/directrices`.
-- No dependas exclusivamente del historial de conversación: utiliza también los archivos de este repositorio.
-- Conserva las versiones originales como referencia. No borres ni sobrescribas el histórico.
-- Crea documentos Markdown independientes por bloques de diez preguntas: `001-010.md`, `011-020.md`, `021-030.md` y así sucesivamente.
-- Cada documento debe contener solo su bloque de diez preguntas, no un resumen acumulativo.
-- Respeta correcciones posteriores del creador. Por ejemplo, la decisión final de la pregunta 130 es la opción 4.
-- Si no encuentras una decisión o no puedes verificarla, márcala como **PENDIENTE DE VERIFICACIÓN**. No rellenes huecos inventando contenido.
-- Actualiza `DIRECTRICES/INDICE.md` con enlaces a los documentos que hayas verificado.
-- Mantén separados **CONFIRMADO**, **PROPUESTA** y **PENDIENTE**.
+## 3. Primera tarea: verificar documentación y estado
 
-El índice histórico actual señala bloques localizados y algunos pendientes de verificación. Comprueba el contenido real antes de modificar esa lista. No declares ausente un bloque solo porque no tenga un encabezado evidente.
+1. Revisa el índice para conocer los bloques documentados y los huecos pendientes.
+2. No vuelvas a reconstruir ni resumir bloques ya documentados.
+3. Si una tarea exige recuperar un bloque ausente, consulta las fuentes históricas pertinentes y marca como pendiente todo lo que no puedas verificar.
+4. Inspecciona el repositorio para determinar qué partes del videojuego existen realmente y cuáles son solo diseño.
+5. Identifica motor, lenguaje, estructura técnica y herramientas únicamente si aparecen en el repositorio o los confirma el creador.
+6. Presenta un informe breve de estado: implementado, parcialmente implementado, no iniciado y bloqueado.
 
-## 3. Segunda tarea: crear una base de proyecto ejecutable
+## 4. Criterios de diseño
 
-Una vez ordenadas las directrices:
-
-1. Inspecciona todos los archivos y determina qué partes del videojuego existen realmente y cuáles son solo diseño.
-2. Identifica motor, lenguaje, estructura técnica y herramientas únicamente si aparecen en el repositorio o los confirma el creador.
-3. Prepara un informe de estado: implementado, parcialmente implementado, no iniciado y bloqueado.
-4. Detecta contradicciones, dependencias técnicas y decisiones que falten.
-5. Presenta un plan de desarrollo por hitos pequeños y comprobables, priorizando una primera versión jugable.
-6. No empieces una implementación grande ni elijas tecnologías importantes sin aprobación del creador cuando la decisión no esté ya confirmada.
-
-No afirmes que una mecánica está terminada hasta que exista implementación comprobable y pruebas pertinentes.
-
-## 4. Criterios de diseño que deben mantenerse
-
-- Videojuego de supervivencia zombi en 3D.
-- Cooperativo previsto para 1 a 4 jugadores, además de experiencia en solitario.
-- Compatibilidad de diseño con PC, mando y móvil; adaptar interfaz y controles a cada dispositivo.
-- Historia seria, cruda y realista, con momentos naturales de humor.
-- Exploración ambiental y edificios interiores explorables como prioridad.
-- Mundo abierto vivo, con actividades, grupos humanos, asentamientos y consecuencias.
-- Sistemas de inventario, saqueo, combate, vehículos, clima, economía y reconstrucción según las directrices confirmadas.
-- No simplificar ni retirar características aprobadas sin consultar al creador.
-- Mantener la continuidad de Diego, Mel, Irene, Frank, Nathan y el resto de personajes; comprobar siempre la cronología antes de escribir escenas nuevas.
+Los criterios concretos deben consultarse en los bloques pertinentes del índice, no copiarse ni reconstruirse en este documento. No retires ni simplifiques características aprobadas sin autorización del creador.
 
 ## 5. Audio y música
 
 Claude también participa en la composición musical del videojuego. Por tanto:
-
 - Reserva y organiza el área `05_AUDIO_Y_MÚSICA` cuando se establezca la estructura general de producción.
-- Trata composición, diseño sonoro, ambientes, efectos y música como entregables del proyecto, no como elementos improvisados al final.
+- Trata composición, diseño sonoro, ambientes, efectos y música como entregables del proyecto.
 - Antes de producir la banda sonora definitiva, confirma con el creador el enfoque musical pendiente y los requisitos de entrega (formatos, loops, stems, integración y nomenclatura).
 - No copies música protegida ni imites de forma demasiado cercana una obra o banda sonora existente.
 
@@ -73,23 +53,16 @@ Claude también participa en la composición musical del videojuego. Por tanto:
 - No sobrescribas el archivo histórico `/directrices`.
 - No cambies decisiones confirmadas sin permiso.
 - Si hay una contradicción, presenta las dos versiones y pregunta.
-- Después de cada hito, informa de archivos modificados, pruebas ejecutadas, resultados reales y asuntos pendientes.
+- Después de cada hito, informa brevemente de archivos modificados, pruebas ejecutadas, resultados reales y asuntos pendientes.
 - Mantén un registro de cambios.
-- No hagas commits que mezclen cambios no relacionados.
+- No mezcles cambios no relacionados en un mismo commit.
 
-## 7. Primer informe que debe entregar Claude
+## 7. Primer informe
 
-Al completar la primera revisión, entrega al creador:
+Entrega al creador:
+1. Estado real de la documentación y huecos que siguen pendientes.
+2. Estado real del repositorio y del código existente.
+3. Primeros hitos de desarrollo, en pasos pequeños.
+4. Preguntas concretas que necesitan decisión del creador.
 
-1. Lista de directrices recuperadas y organizadas.
-2. Bloques que siguen pendientes de localizar o verificar.
-3. Correcciones detectadas y cómo se han aplicado.
-4. Estado real del repositorio y de cualquier código existente.
-5. Propuesta de primeros hitos de desarrollo.
-6. Preguntas concretas que necesitan decisión del creador.
-
-**No declares completada la migración ni comiences a implementar sistemas basándote en documentación incompleta.**
-
----
-
-Esta orden prepara el reinicio del trabajo. No significa que Claude vaya a ejecutarla automáticamente: deberá abrir este repositorio y recibir la instrucción de comenzar por esta orden cuando vuelva a estar disponible.
+No declares completada una migración ni comiences una implementación grande basándote en documentación incompleta.
