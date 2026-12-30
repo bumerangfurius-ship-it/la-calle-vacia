@@ -34,6 +34,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [256–265](256-265.md) — Animaciones de personajes, zombis, combate, interacciones, desplazamiento y vehículos.
 - [266–275](266-275.md) — NPC, animales, interacciones sociales, actividades cotidianas e inteligencia y sentidos de los zombis.
 - [276–285](276-285.md) — Memoria, sonidos, actividad nocturna, luz, mordeduras, transformación y rasgos residuales de los zombis.
+- [286–295](286-295.md) — Obstáculos, entrada en edificios, escaleras, ventanas, detección y persecución de zombis entre plantas, sótanos y garajes.
 
 ## Bloques que todavía hay que recuperar y documentar
 
