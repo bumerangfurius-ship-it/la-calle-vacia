@@ -35,6 +35,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [266–275](266-275.md) — NPC, animales, interacciones sociales, actividades cotidianas e inteligencia y sentidos de los zombis.
 - [276–285](276-285.md) — Memoria, sonidos, actividad nocturna, luz, mordeduras, transformación y rasgos residuales de los zombis.
 - [286–295](286-295.md) — Obstáculos, entrada en edificios, escaleras, ventanas, detección y persecución de zombis entre plantas, sótanos y garajes.
+- [296–305](296-305.md) — Puertas cerradas, formación y migración de hordas, cambios de tamaño, división, permanencia, ataques a asentamientos y consecuencias persistentes.
 
 ## Bloques que todavía hay que recuperar y documentar
 
