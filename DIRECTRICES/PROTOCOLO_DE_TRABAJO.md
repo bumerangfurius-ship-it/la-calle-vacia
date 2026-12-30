@@ -1,9 +1,13 @@
 # Protocolo de trabajo y mantenimiento de directrices
 
-## 1. Antes de trabajar
-- Leer `/CLAUDE.md`, este protocolo, `INDICE.md` y el archivo histórico `/directrices`.
-- Comprobar la rama y el estado actual de los archivos que se vayan a modificar.
-- Identificar las decisiones confirmadas que afectan a la tarea.
+## 1. Consulta eficiente de fuentes
+- La fuente principal del proyecto es la documentación organizada en este repositorio.
+- Al comenzar una tarea, consulta `/CLAUDE.md` y `INDICE.md`; después abre solo los bloques y archivos relevantes para esa tarea.
+- No leas todos los bloques en cada sesión ni cargues el archivo histórico raíz `/directrices` de forma rutinaria.
+- Consulta `/directrices` únicamente para recuperar o verificar decisiones históricas concretas, resolver lagunas o contrastar una discrepancia.
+- Consulta `PERSONAJES.md` solo para trabajo relacionado con personajes o continuidad narrativa.
+- Usa la conversación actual únicamente si el contenido está realmente disponible. No presupongas acceso a conversaciones anteriores ni afirmes recordar información que no puedas consultar.
+- Si la información necesaria no está en los archivos pertinentes ni en el contexto accesible, marca el punto como pendiente y pregunta al creador. No inventes ni deduzcas decisiones.
 
 ## 2. Estado de cada elemento
 Usar estas etiquetas:
@@ -17,9 +21,10 @@ No elevar una propuesta a confirmado por repetición o conveniencia.
 - Crear un documento independiente para cada bloque de diez preguntas.
 - Incluir únicamente las decisiones y aclaraciones de ese bloque.
 - No convertirlo en un resumen acumulativo del proyecto.
-- Incluir contexto suficiente para que el equipo pueda ejecutar las decisiones.
+- Incluir contexto suficiente para ejecutar las decisiones, pero evitar explicaciones repetidas o relleno.
 - Separar claramente pendientes y propuestas.
-- Si una respuesta posterior corrige una decisión del bloque, actualizar el documento del bloque afectado y dejar constancia de la corrección.
+- Al completar cada bloque, guardar el documento y actualizar el índice antes de empezar el siguiente.
+- Si una respuesta posterior corrige una decisión del bloque, actualizar el documento del bloque afectado y dejar constancia breve de la corrección.
 
 ## 4. Correcciones y contradicciones
 - La corrección explícita más reciente del creador prevalece sobre la decisión anterior que corrige.
@@ -27,7 +32,7 @@ No elevar una propuesta a confirmado por repetición o conveniencia.
 - Mantener un registro claro de qué cambió y por qué.
 
 ## 5. Cambios técnicos
-- Inspeccionar primero los archivos y el código relacionados.
+- Inspeccionar primero los archivos y el código relacionados con la tarea; no cargar el proyecto entero sin necesidad.
 - No sobrescribir archivos sin leer su contenido y obtener el SHA actual cuando la operación lo requiera.
 - Preferir cambios pequeños y revisables.
 - Ejecutar pruebas o comprobaciones pertinentes.
