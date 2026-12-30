@@ -37,6 +37,7 @@ La carpeta contiene documentos independientes por bloques de diez preguntas. Cad
 - [286–295](286-295.md) — Obstáculos, entrada en edificios, escaleras, ventanas, detección y persecución de zombis entre plantas, sótanos y garajes.
 - [296–305](296-305.md) — Puertas cerradas, formación y migración de hordas, cambios de tamaño, división, permanencia, ataques a asentamientos y consecuencias persistentes.
 - [306–315](306-315.md) — Zombis rezagados, rutas de hordas, agua, vegetación, carreteras, edificios grandes y reacciones de animales y NPC.
+- [316–325](316-325.md) — Detección y acumulación de zombis alrededor de asentamientos, ataques repetidos y equilibrio entre peligro y periodos de tranquilidad.
 
 ## Bloques que todavía hay que recuperar y documentar
 
