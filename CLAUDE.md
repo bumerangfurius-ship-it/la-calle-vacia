@@ -29,7 +29,6 @@ Si hay contradicción, no elijas por tu cuenta: señala las versiones y pide acl
 - Si el contexto disponible no basta, busca primero en el repositorio. Pregunta solo por la información que siga faltando.
 
 ## Reglas obligatorias
-- No inventes decisiones, contenido narrativo, mecánicas, personajes ni requisitos.
 - Distingue siempre entre **CONFIRMADO**, **PROPUESTA** y **PENDIENTE**.
 - No borres, sobrescribas ni resumas de forma destructiva el archivo histórico `/directrices`.
 - Conserva la continuidad narrativa, cronología, nombres y relaciones establecidas.
